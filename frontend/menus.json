@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 1,
-  "generatedAt" : "2026-11-28T16:14:53.924115419+01:00",
+  "generatedAt" : "2026-11-28T18:16:37.660982103+01:00",
   "menus" : [ {
     "restaurantId" : "pomeranz",
     "validFrom" : "2026-11-24",
@@ -119,28 +119,6 @@
       "dietary" : [ "VEGETARIAN" ]
     } ]
   }, {
-    "restaurantId" : "pomeranz",
-    "validFrom" : "2026-11-27",
-    "validUntil" : "2026-11-27",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://www.restaurant-pomeranz.de/.cm4all/uproc.php/0/2026-11-24-Mittagskarte.pdf?cdp=a&_=1a20b3a2268",
-    "serviceStart" : "11:30",
-    "serviceEnd" : "14:00",
-    "offerNote" : "Kombiangebot: 12,80 € für die Kombination der beiden Hauptgerichte. Wahlweise dazu: Suppe: Erbsen-Minz-Suppe mit geröstetem Sesam; Vorspeise: Crostini mit Tomaten-Mozzarella; Dessert: Profiterole mit Mangoragout. Nur in Verbindung mit mindestens einem Getränk.",
-    "items" : [ {
-      "name" : "Couscous",
-      "category" : "Hauptgerichte",
-      "price" : 12.8,
-      "description" : "Kürbis / Zucchini / Tomatenragout",
-      "dietary" : [ "VEGETARIAN" ]
-    }, {
-      "name" : "Seehechtfilet",
-      "category" : "Hauptgerichte",
-      "price" : 12.8,
-      "description" : "Gemüse / Linsen / Thymianschaum",
-      "dietary" : [ "VEGETARIAN" ]
-    } ]
-  }, {
     "restaurantId" : "isapori",
     "validFrom" : "2026-11-27",
     "validUntil" : "2026-11-27",
@@ -180,6 +158,28 @@
       "category" : "Hauptgerichte",
       "price" : 12.9,
       "dietary" : [ "FISH" ]
+    } ]
+  }, {
+    "restaurantId" : "pomeranz",
+    "validFrom" : "2026-11-27",
+    "validUntil" : "2026-11-27",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.restaurant-pomeranz.de/.cm4all/uproc.php/0/2026-11-24-Mittagskarte.pdf?cdp=a&_=1a20b3a2268",
+    "serviceStart" : "11:30",
+    "serviceEnd" : "14:00",
+    "offerNote" : "Kombiangebot: 12,80 € für die Kombination der beiden Hauptgerichte. Wahlweise dazu: Suppe: Erbsen-Minz-Suppe mit geröstetem Sesam; Vorspeise: Crostini mit Tomaten-Mozzarella; Dessert: Profiterole mit Mangoragout. Nur in Verbindung mit mindestens einem Getränk.",
+    "items" : [ {
+      "name" : "Couscous",
+      "category" : "Hauptgerichte",
+      "price" : 12.8,
+      "description" : "Kürbis / Zucchini / Tomatenragout",
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Seehechtfilet",
+      "category" : "Hauptgerichte",
+      "price" : 12.8,
+      "description" : "Gemüse / Linsen / Thymianschaum",
+      "dietary" : [ "VEGETARIAN" ]
     } ]
   }, {
     "restaurantId" : "goldenes-schiff",
