@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 1,
-  "generatedAt" : "2026-11-28T18:16:37.660982103+01:00",
+  "generatedAt" : "2026-11-29T16:16:17.140547101+01:00",
   "menus" : [ {
     "restaurantId" : "pomeranz",
     "validFrom" : "2026-11-24",
@@ -198,13 +198,6 @@
       "price" : 11.80,
       "dietary" : [ "VEGETARIAN" ]
     } ]
-  }, {
-    "restaurantId" : "uni-passau-mensa",
-    "validFrom" : "2026-11-28",
-    "validUntil" : "2026-11-28",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
-    "items" : [ ]
   }, {
     "restaurantId" : "uni-passau-mensa",
     "validFrom" : "2026-11-29",
@@ -703,5 +696,12 @@
       "guestPrice" : 1.7,
       "dietary" : [ "VEGETARIAN" ]
     } ]
+  }, {
+    "restaurantId" : "uni-passau-mensa",
+    "validFrom" : "2026-12-05",
+    "validUntil" : "2026-12-05",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
+    "items" : [ ]
   } ]
 }
