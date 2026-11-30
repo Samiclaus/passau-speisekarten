@@ -1,211 +1,7 @@
 {
   "schemaVersion" : 1,
-  "generatedAt" : "2026-11-29T18:21:08.325197624+01:00",
+  "generatedAt" : "2026-11-30T19:42:32.657773124+01:00",
   "menus" : [ {
-    "restaurantId" : "pomeranz",
-    "validFrom" : "2026-11-24",
-    "validUntil" : "2026-11-24",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://www.restaurant-pomeranz.de/.cm4all/uproc.php/0/2026-11-24-Mittagskarte.pdf?cdp=a&_=1a20b3a2268",
-    "serviceStart" : "11:30",
-    "serviceEnd" : "14:00",
-    "offerNote" : "Kombiangebot: 12,80 € für die Kombination der beiden Hauptgerichte. Wahlweise dazu: Suppe: Erbsen-Minz-Suppe mit geröstetem Sesam; Vorspeise: Crostini mit Tomaten-Mozzarella; Dessert: Profiterole mit Mangoragout. Nur in Verbindung mit mindestens einem Getränk.",
-    "items" : [ {
-      "name" : "Couscous",
-      "category" : "Hauptgerichte",
-      "price" : 12.8,
-      "description" : "Kürbis / Zucchini / Tomatenragout",
-      "dietary" : [ "VEGETARIAN" ]
-    }, {
-      "name" : "Tagliatelle mit Serrano",
-      "category" : "Hauptgerichte",
-      "price" : 12.8,
-      "description" : "Serranoschinken / Pilze / Erbsen / Grana Padano",
-      "dietary" : [ "VEGETARIAN" ]
-    } ]
-  }, {
-    "restaurantId" : "goldenes-schiff",
-    "validFrom" : "2026-11-24",
-    "validUntil" : "2026-11-24",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://goldenesschiff.de/sonstiges/mittagsangebote",
-    "items" : [ {
-      "name" : "Putencurry mit Basmatireis",
-      "category" : "Hauptgerichte",
-      "price" : 11.80,
-      "dietary" : [ "POULTRY" ]
-    }, {
-      "name" : "Spaghetti mit Gorgonzolasoße",
-      "category" : "Hauptgerichte",
-      "price" : 11.80,
-      "dietary" : [ "VEGETARIAN" ]
-    } ]
-  }, {
-    "restaurantId" : "pomeranz",
-    "validFrom" : "2026-11-25",
-    "validUntil" : "2026-11-25",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://www.restaurant-pomeranz.de/.cm4all/uproc.php/0/2026-11-24-Mittagskarte.pdf?cdp=a&_=1a20b3a2268",
-    "serviceStart" : "11:30",
-    "serviceEnd" : "14:00",
-    "offerNote" : "Kombiangebot: 12,80 € für die Kombination der beiden Hauptgerichte. Wahlweise dazu: Suppe: Erbsen-Minz-Suppe mit geröstetem Sesam; Vorspeise: Crostini mit Tomaten-Mozzarella; Dessert: Profiterole mit Mangoragout. Nur in Verbindung mit mindestens einem Getränk.",
-    "items" : [ {
-      "name" : "Couscous",
-      "category" : "Hauptgerichte",
-      "price" : 12.8,
-      "description" : "Kürbis / Zucchini / Tomatenragout",
-      "dietary" : [ "VEGETARIAN" ]
-    }, {
-      "name" : "Gebratenem Hähnchenbrustfilet",
-      "category" : "Hauptgerichte",
-      "price" : 12.8,
-      "description" : "Glasierte Karotten / Polenta / Tomatenjus",
-      "dietary" : [ "POULTRY" ]
-    } ]
-  }, {
-    "restaurantId" : "goldenes-schiff",
-    "validFrom" : "2026-11-25",
-    "validUntil" : "2026-11-25",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://goldenesschiff.de/sonstiges/mittagsangebote",
-    "items" : [ {
-      "name" : "Putencurry mit Basmatireis",
-      "category" : "Hauptgerichte",
-      "price" : 11.80,
-      "dietary" : [ "POULTRY" ]
-    }, {
-      "name" : "Brokkoli-Kartoffelgratin mit Salatgarnitur",
-      "category" : "Hauptgerichte",
-      "price" : 11.80,
-      "dietary" : [ "VEGETARIAN" ]
-    } ]
-  }, {
-    "restaurantId" : "pomeranz",
-    "validFrom" : "2026-11-26",
-    "validUntil" : "2026-11-26",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://www.restaurant-pomeranz.de/.cm4all/uproc.php/0/2026-11-24-Mittagskarte.pdf?cdp=a&_=1a20b3a2268",
-    "serviceStart" : "11:30",
-    "serviceEnd" : "14:00",
-    "offerNote" : "Kombiangebot: 12,80 € für die Kombination der beiden Hauptgerichte. Wahlweise dazu: Suppe: Erbsen-Minz-Suppe mit geröstetem Sesam; Vorspeise: Crostini mit Tomaten-Mozzarella; Dessert: Profiterole mit Mangoragout. Nur in Verbindung mit mindestens einem Getränk.",
-    "items" : [ {
-      "name" : "Couscous",
-      "category" : "Hauptgerichte",
-      "price" : 12.8,
-      "description" : "Kürbis / Zucchini / Tomatenragout",
-      "dietary" : [ "VEGETARIAN" ]
-    }, {
-      "name" : "Piccata von der Pute (Käsemantel)",
-      "category" : "Hauptgerichte",
-      "price" : 12.8,
-      "description" : "Zucchini / Langkornreis / Tomatensoße",
-      "dietary" : [ "POULTRY" ]
-    } ]
-  }, {
-    "restaurantId" : "goldenes-schiff",
-    "validFrom" : "2026-11-26",
-    "validUntil" : "2026-11-26",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://goldenesschiff.de/sonstiges/mittagsangebote",
-    "items" : [ {
-      "name" : "Lasagne al Forno mit Salatgarnitur",
-      "category" : "Hauptgerichte",
-      "price" : 11.80,
-      "dietary" : [ "VEGETARIAN" ]
-    }, {
-      "name" : "Omelette mit Austernpilze und Salatgarnitur",
-      "category" : "Hauptgerichte",
-      "price" : 11.80,
-      "dietary" : [ "VEGETARIAN" ]
-    } ]
-  }, {
-    "restaurantId" : "isapori",
-    "validFrom" : "2026-11-27",
-    "validUntil" : "2026-11-27",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://sapori-toscana.com/",
-    "items" : [ {
-      "name" : "Pizza Nduja",
-      "category" : "Hauptgerichte",
-      "price" : 14.0,
-      "description" : "Nduja, Oliven, Peperoni, kapern",
-      "dietary" : [ "PORK" ]
-    }, {
-      "name" : "Pollo al forno in sugo di pomodoro",
-      "category" : "Hauptgerichte",
-      "price" : 13.7,
-      "description" : "",
-      "dietary" : [ "POULTRY" ]
-    } ]
-  }, {
-    "restaurantId" : "wilma-wunder",
-    "validFrom" : "2026-11-27",
-    "validUntil" : "2026-11-27",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://www.amadeusgo.de/selfordering/index/Ay7yoX/?table=aKstqjlQoGieF%2BygO0DbrVAqxTj2dSePdDHM%2FbwNRv3nngSZT4A%2BGPlXy3ghjVZP7B2hHaRD",
-    "items" : [ {
-      "name" : "Bandnudeln mit Tomaten-Hackfleischsoße und Hartkäse",
-      "category" : "Hauptgerichte",
-      "price" : 12.9,
-      "dietary" : [ "MEAT" ]
-    }, {
-      "name" : "Hähnchengeschnetzeltes mit Spätzle",
-      "category" : "Hauptgerichte",
-      "price" : 12.9,
-      "dietary" : [ "POULTRY" ]
-    }, {
-      "name" : "Flammkuchen mit Thunfisch, Kirschtomaten und Zwiebeln",
-      "category" : "Hauptgerichte",
-      "price" : 12.9,
-      "dietary" : [ "FISH" ]
-    } ]
-  }, {
-    "restaurantId" : "pomeranz",
-    "validFrom" : "2026-11-27",
-    "validUntil" : "2026-11-27",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://www.restaurant-pomeranz.de/.cm4all/uproc.php/0/2026-11-24-Mittagskarte.pdf?cdp=a&_=1a20b3a2268",
-    "serviceStart" : "11:30",
-    "serviceEnd" : "14:00",
-    "offerNote" : "Kombiangebot: 12,80 € für die Kombination der beiden Hauptgerichte. Wahlweise dazu: Suppe: Erbsen-Minz-Suppe mit geröstetem Sesam; Vorspeise: Crostini mit Tomaten-Mozzarella; Dessert: Profiterole mit Mangoragout. Nur in Verbindung mit mindestens einem Getränk.",
-    "items" : [ {
-      "name" : "Couscous",
-      "category" : "Hauptgerichte",
-      "price" : 12.8,
-      "description" : "Kürbis / Zucchini / Tomatenragout",
-      "dietary" : [ "VEGETARIAN" ]
-    }, {
-      "name" : "Seehechtfilet",
-      "category" : "Hauptgerichte",
-      "price" : 12.8,
-      "description" : "Gemüse / Linsen / Thymianschaum",
-      "dietary" : [ "VEGETARIAN" ]
-    } ]
-  }, {
-    "restaurantId" : "goldenes-schiff",
-    "validFrom" : "2026-11-27",
-    "validUntil" : "2026-11-27",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://goldenesschiff.de/sonstiges/mittagsangebote",
-    "items" : [ {
-      "name" : "Gebackenes Seelachsfilet mit Remouladensoße und Salzkartoffeln",
-      "category" : "Hauptgerichte",
-      "price" : 11.80,
-      "dietary" : [ "VEGETARIAN" ]
-    }, {
-      "name" : "Omelette mit Austernpilze und Salatgarnitur",
-      "category" : "Hauptgerichte",
-      "price" : 11.80,
-      "dietary" : [ "VEGETARIAN" ]
-    } ]
-  }, {
-    "restaurantId" : "uni-passau-mensa",
-    "validFrom" : "2026-11-29",
-    "validUntil" : "2026-11-29",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
-    "items" : [ ]
-  }, {
     "restaurantId" : "uni-passau-mensa",
     "validFrom" : "2026-11-30",
     "validUntil" : "2026-11-30",
@@ -220,7 +16,7 @@
       "guestPrice" : 1.5,
       "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "Bio-Penne Rigate mit Bio-Käse-Sahnesauce",
+      "name" : "Bio-Pasta mit Bio-Käse-Sahnesauce",
       "category" : "Hauptgerichte",
       "price" : 2.3,
       "studentPrice" : 2.3,
@@ -236,6 +32,14 @@
       "guestPrice" : 7.1,
       "dietary" : [ "GLUTEN_FREE", "VEGETARIAN" ]
     }, {
+      "name" : "Veganer Lahmacun",
+      "category" : "Hauptgerichte",
+      "price" : 4.4,
+      "studentPrice" : 4.4,
+      "employeePrice" : 5.7,
+      "guestPrice" : 7.4,
+      "dietary" : [ "VEGAN" ]
+    }, {
       "name" : "Hacksteak, Zwiebelsauce und Kartoffelpüree",
       "category" : "Hauptgerichte",
       "price" : 4.4,
@@ -243,6 +47,30 @@
       "employeePrice" : 5.7,
       "guestPrice" : 7.4,
       "dietary" : [ "BEEF", "PORK" ]
+    }, {
+      "name" : "Pizza Magherita",
+      "category" : "Hauptgerichte",
+      "price" : 6.7,
+      "studentPrice" : 6.7,
+      "employeePrice" : 7.1,
+      "guestPrice" : 7.1,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Pizza Vegan",
+      "category" : "Hauptgerichte",
+      "price" : 8.1,
+      "studentPrice" : 8.1,
+      "employeePrice" : 8.6,
+      "guestPrice" : 8.6,
+      "dietary" : [ "VEGAN" ]
+    }, {
+      "name" : "Pizza Diavola",
+      "category" : "Hauptgerichte",
+      "price" : 9.0,
+      "studentPrice" : 9.0,
+      "employeePrice" : 9.5,
+      "guestPrice" : 9.5,
+      "dietary" : [ "PORK" ]
     }, {
       "name" : "Kartoffelpüree",
       "category" : "Beilagen",
@@ -260,23 +88,23 @@
       "guestPrice" : 2.0,
       "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "Karotten-Rahmgemüse",
+      "name" : "Buttergemüse",
       "category" : "Beilagen",
       "price" : 1.4,
       "studentPrice" : 1.4,
       "employeePrice" : 1.5,
       "guestPrice" : 2.0,
+      "dietary" : [ "GLUTEN_FREE", "VEGETARIAN" ]
+    }, {
+      "name" : "Salat Buffet",
+      "category" : "Beilagen",
+      "price" : 3.4,
+      "studentPrice" : 3.4,
+      "employeePrice" : 3.9,
+      "guestPrice" : 4.6,
       "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "Röstkartoffeln",
-      "category" : "Beilagen",
-      "price" : 1.4,
-      "studentPrice" : 1.4,
-      "employeePrice" : 1.5,
-      "guestPrice" : 2.0,
-      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
-    }, {
-      "name" : "Pudding mit Vanillegeschmack und Johannisbeeren",
+      "name" : "Erdbeerjoghurt",
       "category" : "Nachspeisen",
       "price" : 0.9,
       "studentPrice" : 0.9,
@@ -284,7 +112,15 @@
       "guestPrice" : 1.6,
       "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "Haselnussnougatquark",
+      "name" : "Pudding mit Vanillegeschmack und Brombeeren",
+      "category" : "Nachspeisen",
+      "price" : 0.9,
+      "studentPrice" : 0.9,
+      "employeePrice" : 1.1,
+      "guestPrice" : 1.6,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Aprikosenquark",
       "category" : "Nachspeisen",
       "price" : 0.9,
       "studentPrice" : 0.9,
@@ -299,6 +135,47 @@
       "employeePrice" : 1.5,
       "guestPrice" : 1.7,
       "dietary" : [ "VEGAN" ]
+    } ]
+  }, {
+    "restaurantId" : "isapori",
+    "validFrom" : "2026-11-30",
+    "validUntil" : "2026-11-30",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://sapori-toscana.com/",
+    "items" : [ {
+      "name" : "Spaghettoni Nduja",
+      "category" : "Hauptgerichte",
+      "price" : 13.0,
+      "description" : "Zwiebeln, Pomodoro, Nduja, Öl",
+      "dietary" : [ "PORK" ]
+    }, {
+      "name" : "Malfatti Ricotta – Spinat",
+      "category" : "Hauptgerichte",
+      "price" : 12.5,
+      "description" : "Spinat-Ricotta-Nocken",
+      "dietary" : [ "VEGETARIAN" ]
+    } ]
+  }, {
+    "restaurantId" : "wilma-wunder",
+    "validFrom" : "2026-11-30",
+    "validUntil" : "2026-11-30",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.amadeusgo.de/selfordering/index/Ay7yoX/?table=aKstqjlQoGieF%2BygO0DbrVAqxTj2dSePdDHM%2FbwNRv3nngSZT4A%2BGPlXy3ghjVZP7B2hHaRD",
+    "items" : [ {
+      "name" : "Fleischpflanzerl mit Kartoffelpüree und Tomatensoße",
+      "category" : "Hauptgerichte",
+      "price" : 12.9,
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Gnocchi mit Kürbis,Kräuter und Hackfleisch in Rahm",
+      "category" : "Hauptgerichte",
+      "price" : 12.9,
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Flammkuchen mit Feta, Spinat, Zwiebel und Schmand",
+      "category" : "Hauptgerichte",
+      "price" : 11.9,
+      "dietary" : [ "VEGETARIAN" ]
     } ]
   }, {
     "restaurantId" : "uni-passau-mensa",
@@ -355,14 +232,6 @@
       "guestPrice" : 2.0,
       "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "Potato dipp strips",
-      "category" : "Beilagen",
-      "price" : 1.4,
-      "studentPrice" : 1.4,
-      "employeePrice" : 1.5,
-      "guestPrice" : 2.0,
-      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
-    }, {
       "name" : "Bunter Kartoffelsalat",
       "category" : "Beilagen",
       "price" : 1.4,
@@ -378,6 +247,14 @@
       "employeePrice" : 1.5,
       "guestPrice" : 2.0,
       "dietary" : [ "GLUTEN_FREE", "VEGETARIAN" ]
+    }, {
+      "name" : "Potato dipp strips",
+      "category" : "Beilagen",
+      "price" : 1.4,
+      "studentPrice" : 1.4,
+      "employeePrice" : 1.5,
+      "guestPrice" : 2.0,
+      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
       "name" : "Aprikosenjoghurt",
       "category" : "Nachspeisen",
@@ -401,6 +278,86 @@
       "studentPrice" : 1.2,
       "employeePrice" : 1.5,
       "guestPrice" : 1.7,
+      "dietary" : [ "VEGETARIAN" ]
+    } ]
+  }, {
+    "restaurantId" : "pomeranz",
+    "validFrom" : "2026-12-01",
+    "validUntil" : "2026-12-01",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.restaurant-pomeranz.de/.cm4all/uproc.php/0/2026-12-01-Mittagskarte.pdf?cdp=a&_=1a22d4bc0c8",
+    "serviceStart" : "11:30",
+    "serviceEnd" : "14:00",
+    "offerNote" : "Kombiangebot: 13,90 € für die Kombination der beiden Hauptgerichte. Wahlweise dazu: Suppe: Spinat-Kokos-Suppe mit geröstetem Sesam; Vorspeise: Couscous-Antipasti mit Zitronendip; Dessert: Profiterole mit Mangoragout. Nur in Verbindung mit mindestens einem Getränk.",
+    "items" : [ {
+      "name" : "Pilz-Risotto",
+      "category" : "Hauptgerichte",
+      "price" : 13.9,
+      "description" : "Frische Tomaten / Rucola / Grana Padano",
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Hähnchenbrustfilet",
+      "category" : "Hauptgerichte",
+      "price" : 13.9,
+      "description" : "Ofenkartoffeln / Zwiebelsoße",
+      "dietary" : [ "POULTRY" ]
+    } ]
+  }, {
+    "restaurantId" : "goldenes-schiff",
+    "validFrom" : "2026-12-01",
+    "validUntil" : "2026-12-01",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://goldenesschiff.de/sonstiges/mittagsangebote",
+    "items" : [ {
+      "name" : "Pulled Pork Burger mit Pommes",
+      "category" : "Hauptgerichte",
+      "price" : 11.8,
+      "dietary" : [ "PORK" ]
+    }, {
+      "name" : "Rahmschwammerl mit Semmelknödel",
+      "category" : "Hauptgerichte",
+      "price" : 11.8,
+      "dietary" : [ "VEGETARIAN" ]
+    } ]
+  }, {
+    "restaurantId" : "isapori",
+    "validFrom" : "2026-12-01",
+    "validUntil" : "2026-12-01",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://sapori-toscana.com/",
+    "items" : [ {
+      "name" : "Farfale con panna e salmone",
+      "category" : "Hauptgerichte",
+      "price" : 15.0,
+      "description" : "Butter, Sahne, Lachsfilet",
+      "dietary" : [ "FISH" ]
+    }, {
+      "name" : "Fagioli con Salsicia Italiana",
+      "category" : "Hauptgerichte",
+      "price" : 14.0,
+      "description" : "Zwiebeln, Karotten, Pomodori, Salsicia, Sellerie, Canelini Bohenen",
+      "dietary" : [ "PORK" ]
+    } ]
+  }, {
+    "restaurantId" : "wilma-wunder",
+    "validFrom" : "2026-12-01",
+    "validUntil" : "2026-12-01",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.amadeusgo.de/selfordering/index/Ay7yoX/?table=aKstqjlQoGieF%2BygO0DbrVAqxTj2dSePdDHM%2FbwNRv3nngSZT4A%2BGPlXy3ghjVZP7B2hHaRD",
+    "items" : [ {
+      "name" : "Fleischpflanzerl mit Kartoffelpüree und Tomatensoße",
+      "category" : "Hauptgerichte",
+      "price" : 12.9,
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Gnocchi mit Kürbis,Kräuter und Hackfleisch in Rahm",
+      "category" : "Hauptgerichte",
+      "price" : 12.9,
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Flammkuchen mit Feta, Spinat, Zwiebel und Schmand",
+      "category" : "Hauptgerichte",
+      "price" : 11.9,
       "dietary" : [ "VEGETARIAN" ]
     } ]
   }, {
@@ -499,6 +456,92 @@
       "dietary" : [ "VEGAN" ]
     } ]
   }, {
+    "restaurantId" : "pomeranz",
+    "validFrom" : "2026-12-02",
+    "validUntil" : "2026-12-02",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.restaurant-pomeranz.de/.cm4all/uproc.php/0/2026-12-01-Mittagskarte.pdf?cdp=a&_=1a22d4bc0c8",
+    "serviceStart" : "11:30",
+    "serviceEnd" : "14:00",
+    "offerNote" : "Kombiangebot: 13,90 € für die Kombination der beiden Hauptgerichte. Wahlweise dazu: Suppe: Spinat-Kokos-Suppe mit geröstetem Sesam; Vorspeise: Couscous-Antipasti mit Zitronendip; Dessert: Profiterole mit Mangoragout. Nur in Verbindung mit mindestens einem Getränk.",
+    "items" : [ {
+      "name" : "Pilz-Risotto",
+      "category" : "Hauptgerichte",
+      "price" : 13.9,
+      "description" : "Frische Tomaten / Rucola / Grana Padano",
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Puten-Curry",
+      "category" : "Hauptgerichte",
+      "price" : 13.9,
+      "description" : "Gemüse / Langkornreis / Currysoße",
+      "dietary" : [ "POULTRY" ]
+    } ]
+  }, {
+    "restaurantId" : "goldenes-schiff",
+    "validFrom" : "2026-12-02",
+    "validUntil" : "2026-12-02",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://goldenesschiff.de/sonstiges/mittagsangebote",
+    "items" : [ {
+      "name" : "Pulled Pork Burger mit Pommes",
+      "category" : "Hauptgerichte",
+      "price" : 11.8,
+      "dietary" : [ "PORK" ]
+    }, {
+      "name" : "Spaghetti mit Linsen-Gemüsebolognese (veggie)",
+      "category" : "Hauptgerichte",
+      "price" : 11.8,
+      "dietary" : [ "VEGETARIAN" ]
+    } ]
+  }, {
+    "restaurantId" : "isapori",
+    "validFrom" : "2026-12-02",
+    "validUntil" : "2026-12-02",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://sapori-toscana.com/",
+    "items" : [ {
+      "name" : "Pizza Gurme",
+      "category" : "Hauptgerichte",
+      "price" : 15.7,
+      "description" : "Speck al crudo, Mascarpone, Nduja",
+      "dietary" : [ "PORK" ]
+    }, {
+      "name" : "Fussili al Pesto",
+      "category" : "Hauptgerichte",
+      "price" : 13.0,
+      "description" : "Öl, Parmesan, Knoblauch, Basilikum",
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Fussili con Tonno Limone",
+      "category" : "Hauptgerichte",
+      "price" : 13.8,
+      "description" : "Öl, Butter, Kapern, Tonno, Zitronen",
+      "dietary" : [ "FISH" ]
+    } ]
+  }, {
+    "restaurantId" : "wilma-wunder",
+    "validFrom" : "2026-12-02",
+    "validUntil" : "2026-12-02",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.amadeusgo.de/selfordering/index/Ay7yoX/?table=aKstqjlQoGieF%2BygO0DbrVAqxTj2dSePdDHM%2FbwNRv3nngSZT4A%2BGPlXy3ghjVZP7B2hHaRD",
+    "items" : [ {
+      "name" : "Fleischpflanzerl mit Kartoffelpüree und Tomatensoße",
+      "category" : "Hauptgerichte",
+      "price" : 12.9,
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Gnocchi mit Kürbis,Kräuter und Hackfleisch in Rahm",
+      "category" : "Hauptgerichte",
+      "price" : 12.9,
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Flammkuchen mit Feta, Spinat, Zwiebel und Schmand",
+      "category" : "Hauptgerichte",
+      "price" : 11.9,
+      "dietary" : [ "VEGETARIAN" ]
+    } ]
+  }, {
     "restaurantId" : "uni-passau-mensa",
     "validFrom" : "2026-12-03",
     "validUntil" : "2026-12-03",
@@ -561,7 +604,7 @@
       "guestPrice" : 2.0,
       "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "Pommes frites",
+      "name" : "Rosenkohlgemüse",
       "category" : "Beilagen",
       "price" : 1.4,
       "studentPrice" : 1.4,
@@ -569,7 +612,7 @@
       "guestPrice" : 2.0,
       "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
-      "name" : "Rosenkohlgemüse",
+      "name" : "Pommes frites",
       "category" : "Beilagen",
       "price" : 1.4,
       "studentPrice" : 1.4,
@@ -602,6 +645,86 @@
       "dietary" : [ "VEGETARIAN" ]
     } ]
   }, {
+    "restaurantId" : "pomeranz",
+    "validFrom" : "2026-12-03",
+    "validUntil" : "2026-12-03",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.restaurant-pomeranz.de/.cm4all/uproc.php/0/2026-12-01-Mittagskarte.pdf?cdp=a&_=1a22d4bc0c8",
+    "serviceStart" : "11:30",
+    "serviceEnd" : "14:00",
+    "offerNote" : "Kombiangebot: 13,90 € für die Kombination der beiden Hauptgerichte. Wahlweise dazu: Suppe: Spinat-Kokos-Suppe mit geröstetem Sesam; Vorspeise: Couscous-Antipasti mit Zitronendip; Dessert: Profiterole mit Mangoragout. Nur in Verbindung mit mindestens einem Getränk.",
+    "items" : [ {
+      "name" : "Pilz-Risotto",
+      "category" : "Hauptgerichte",
+      "price" : 13.9,
+      "description" : "Frische Tomaten / Rucola / Grana Padano",
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Risotto con Serrano",
+      "category" : "Hauptgerichte",
+      "price" : 13.9,
+      "description" : "Pilze / Frische Tomaten / Grana Padano",
+      "dietary" : [ "VEGETARIAN" ]
+    } ]
+  }, {
+    "restaurantId" : "goldenes-schiff",
+    "validFrom" : "2026-12-03",
+    "validUntil" : "2026-12-03",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://goldenesschiff.de/sonstiges/mittagsangebote",
+    "items" : [ {
+      "name" : "Schnitzel Wiener Art mit hausgemachten Kartoffelsalat",
+      "category" : "Hauptgerichte",
+      "price" : 11.8,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Spaghetti mit Linsen-Gemüsebolognese (veggie)",
+      "category" : "Hauptgerichte",
+      "price" : 11.8,
+      "dietary" : [ "VEGETARIAN" ]
+    } ]
+  }, {
+    "restaurantId" : "isapori",
+    "validFrom" : "2026-12-03",
+    "validUntil" : "2026-12-03",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://sapori-toscana.com/",
+    "items" : [ {
+      "name" : "Tortelini Di carne in brodo Vegetale von Facaccia",
+      "category" : "Hauptgerichte",
+      "price" : 12.0,
+      "description" : "",
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Penne al Ragu oder Tomatensauce",
+      "category" : "Hauptgerichte",
+      "price" : 13.0,
+      "description" : "",
+      "dietary" : [ "MEAT" ]
+    } ]
+  }, {
+    "restaurantId" : "wilma-wunder",
+    "validFrom" : "2026-12-03",
+    "validUntil" : "2026-12-03",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.amadeusgo.de/selfordering/index/Ay7yoX/?table=aKstqjlQoGieF%2BygO0DbrVAqxTj2dSePdDHM%2FbwNRv3nngSZT4A%2BGPlXy3ghjVZP7B2hHaRD",
+    "items" : [ {
+      "name" : "Fleischpflanzerl mit Kartoffelpüree und Tomatensoße",
+      "category" : "Hauptgerichte",
+      "price" : 12.9,
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Gnocchi mit Kürbis,Kräuter und Hackfleisch in Rahm",
+      "category" : "Hauptgerichte",
+      "price" : 12.9,
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Flammkuchen mit Feta, Spinat, Zwiebel und Schmand",
+      "category" : "Hauptgerichte",
+      "price" : 11.9,
+      "dietary" : [ "VEGETARIAN" ]
+    } ]
+  }, {
     "restaurantId" : "uni-passau-mensa",
     "validFrom" : "2026-12-04",
     "validUntil" : "2026-12-04",
@@ -624,14 +747,6 @@
       "guestPrice" : 6.1,
       "dietary" : [ "VEGAN" ]
     }, {
-      "name" : "Frühlingsrolle mit Sweetchili und Basmatireis",
-      "category" : "Hauptgerichte",
-      "price" : 3.8,
-      "studentPrice" : 3.8,
-      "employeePrice" : 4.7,
-      "guestPrice" : 7.1,
-      "dietary" : [ "VEGAN" ]
-    }, {
       "name" : "Apfel- und Blaubeerpfannkuchen mit Vanillesoße",
       "category" : "Hauptgerichte",
       "price" : 3.8,
@@ -639,6 +754,14 @@
       "employeePrice" : 4.7,
       "guestPrice" : 7.1,
       "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Frühlingsrolle mit Sweetchili und Basmatireis",
+      "category" : "Hauptgerichte",
+      "price" : 3.8,
+      "studentPrice" : 3.8,
+      "employeePrice" : 4.7,
+      "guestPrice" : 7.1,
+      "dietary" : [ "VEGAN" ]
     }, {
       "name" : "Seelachs \"Müllerin\" mit Petersilienkartoffeln",
       "category" : "Hauptgerichte",
@@ -697,9 +820,96 @@
       "dietary" : [ "VEGETARIAN" ]
     } ]
   }, {
+    "restaurantId" : "pomeranz",
+    "validFrom" : "2026-12-04",
+    "validUntil" : "2026-12-04",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.restaurant-pomeranz.de/.cm4all/uproc.php/0/2026-12-01-Mittagskarte.pdf?cdp=a&_=1a22d4bc0c8",
+    "serviceStart" : "11:30",
+    "serviceEnd" : "14:00",
+    "offerNote" : "Kombiangebot: 13,90 € für die Kombination der beiden Hauptgerichte. Wahlweise dazu: Suppe: Spinat-Kokos-Suppe mit geröstetem Sesam; Vorspeise: Couscous-Antipasti mit Zitronendip; Dessert: Profiterole mit Mangoragout. Nur in Verbindung mit mindestens einem Getränk.",
+    "items" : [ {
+      "name" : "Pilz-Risotto",
+      "category" : "Hauptgerichte",
+      "price" : 13.9,
+      "description" : "Frische Tomaten / Rucola / Grana Padano",
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Spaghetti Pescatore",
+      "category" : "Hauptgerichte",
+      "price" : 13.9,
+      "description" : "Fischfilet / Calamari / Fischfond",
+      "dietary" : [ "FISH" ]
+    } ]
+  }, {
+    "restaurantId" : "goldenes-schiff",
+    "validFrom" : "2026-12-04",
+    "validUntil" : "2026-12-04",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://goldenesschiff.de/sonstiges/mittagsangebote",
+    "items" : [ {
+      "name" : "Gebackenes Seelachsfilet mit Remouladensoße und Salzkartoffeln",
+      "category" : "Hauptgerichte",
+      "price" : 11.8,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "In Weinteig gebackene Auberginen mit Joghurtdip und Salatgarnitur",
+      "category" : "Hauptgerichte",
+      "price" : 11.8,
+      "dietary" : [ "VEGETARIAN" ]
+    } ]
+  }, {
+    "restaurantId" : "isapori",
+    "validFrom" : "2026-12-04",
+    "validUntil" : "2026-12-04",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://sapori-toscana.com/",
+    "items" : [ {
+      "name" : "Pizza Nduja",
+      "category" : "Hauptgerichte",
+      "price" : 14.0,
+      "description" : "Nduja, Oliven, Peperoni, kapern",
+      "dietary" : [ "PORK" ]
+    }, {
+      "name" : "Pollo al forno in sugo di pomodoro",
+      "category" : "Hauptgerichte",
+      "price" : 13.7,
+      "description" : "",
+      "dietary" : [ "POULTRY" ]
+    } ]
+  }, {
+    "restaurantId" : "wilma-wunder",
+    "validFrom" : "2026-12-04",
+    "validUntil" : "2026-12-04",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.amadeusgo.de/selfordering/index/Ay7yoX/?table=aKstqjlQoGieF%2BygO0DbrVAqxTj2dSePdDHM%2FbwNRv3nngSZT4A%2BGPlXy3ghjVZP7B2hHaRD",
+    "items" : [ {
+      "name" : "Fleischpflanzerl mit Kartoffelpüree und Tomatensoße",
+      "category" : "Hauptgerichte",
+      "price" : 12.9,
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Gnocchi mit Kürbis,Kräuter und Hackfleisch in Rahm",
+      "category" : "Hauptgerichte",
+      "price" : 12.9,
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Flammkuchen mit Feta, Spinat, Zwiebel und Schmand",
+      "category" : "Hauptgerichte",
+      "price" : 11.9,
+      "dietary" : [ "VEGETARIAN" ]
+    } ]
+  }, {
     "restaurantId" : "uni-passau-mensa",
     "validFrom" : "2026-12-05",
     "validUntil" : "2026-12-05",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
+    "items" : [ ]
+  }, {
+    "restaurantId" : "uni-passau-mensa",
+    "validFrom" : "2026-12-06",
+    "validUntil" : "2026-12-06",
     "status" : "CURRENT",
     "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
     "items" : [ ]
