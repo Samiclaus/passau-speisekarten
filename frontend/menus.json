@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 1,
-  "generatedAt" : "2026-12-02T10:28:46.925937745+01:00",
+  "generatedAt" : "2026-12-03T07:35:18.279549090+01:00",
   "menus" : [ {
     "restaurantId" : "pomeranz",
     "validFrom" : "2026-12-01",
@@ -39,125 +39,6 @@
       "category" : "Hauptgerichte",
       "price" : 11.8,
       "dietary" : [ "VEGETARIAN" ]
-    } ]
-  }, {
-    "restaurantId" : "uni-passau-mensa",
-    "validFrom" : "2026-12-02",
-    "validUntil" : "2026-12-02",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
-    "items" : [ {
-      "name" : "Paprika-Creme-Suppe",
-      "category" : "Suppen",
-      "price" : 0.8,
-      "studentPrice" : 0.8,
-      "employeePrice" : 1.0,
-      "guestPrice" : 1.5,
-      "dietary" : [ "VEGETARIAN" ]
-    }, {
-      "name" : "Steinpilzrisotto",
-      "category" : "Hauptgerichte",
-      "price" : 2.3,
-      "studentPrice" : 2.3,
-      "employeePrice" : 3.3,
-      "guestPrice" : 6.1,
-      "dietary" : [ "CONTAINS_ALCOHOL", "GLUTEN_FREE", "VEGETARIAN" ]
-    }, {
-      "name" : "Süßer Semmelschmarrn mit Apfelmus",
-      "category" : "Hauptgerichte",
-      "price" : 2.3,
-      "studentPrice" : 2.3,
-      "employeePrice" : 3.3,
-      "guestPrice" : 6.1,
-      "dietary" : [ "CONTAINS_ALCOHOL", "VEGETARIAN" ]
-    }, {
-      "name" : "Mariniertes Tofusteak auf buntem Vollkornnudelsalat",
-      "category" : "Hauptgerichte",
-      "price" : 4.4,
-      "studentPrice" : 4.4,
-      "employeePrice" : 5.7,
-      "guestPrice" : 7.4,
-      "dietary" : [ "VEGAN" ]
-    }, {
-      "name" : "Currygeschnetzeltes von der Pute mit Gemüse und ReisF",
-      "category" : "Hauptgerichte",
-      "price" : 5.5,
-      "studentPrice" : 5.5,
-      "employeePrice" : 6.7,
-      "guestPrice" : 8.2,
-      "dietary" : [ "GLUTEN_FREE", "POULTRY" ]
-    }, {
-      "name" : "Burger Juradistl-Rind-Linsen mit Potatoes Dippers",
-      "category" : "Hauptgerichte",
-      "price" : 5.7,
-      "studentPrice" : 5.7,
-      "employeePrice" : 6.9,
-      "guestPrice" : 8.4,
-      "dietary" : [ "BEEF", "JURADISTL" ]
-    }, {
-      "name" : "Bio-Reis",
-      "category" : "Beilagen",
-      "price" : 1.2,
-      "studentPrice" : 1.2,
-      "employeePrice" : 1.4,
-      "guestPrice" : 1.9,
-      "dietary" : [ "ORGANIC", "VEGAN" ]
-    }, {
-      "name" : "Gemischter Salat",
-      "category" : "Beilagen",
-      "price" : 1.3,
-      "studentPrice" : 1.3,
-      "employeePrice" : 1.5,
-      "guestPrice" : 2.0,
-      "dietary" : [ "VEGETARIAN" ]
-    }, {
-      "name" : "Potato dipp strips",
-      "category" : "Beilagen",
-      "price" : 1.4,
-      "studentPrice" : 1.4,
-      "employeePrice" : 1.5,
-      "guestPrice" : 2.0,
-      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
-    }, {
-      "name" : "Broccoli",
-      "category" : "Beilagen",
-      "price" : 1.4,
-      "studentPrice" : 1.4,
-      "employeePrice" : 1.5,
-      "guestPrice" : 2.0,
-      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
-    }, {
-      "name" : "Mango Joghurt",
-      "category" : "Nachspeisen",
-      "price" : 0.9,
-      "studentPrice" : 0.9,
-      "employeePrice" : 1.1,
-      "guestPrice" : 1.6,
-      "dietary" : [ "VEGETARIAN" ]
-    }, {
-      "name" : "Mandelpudding - vegan",
-      "category" : "Nachspeisen",
-      "price" : 1.0,
-      "studentPrice" : 1.0,
-      "employeePrice" : 1.2,
-      "guestPrice" : 1.6,
-      "dietary" : [ "VEGAN" ]
-    }, {
-      "name" : "Bio-Schokoladenpudding",
-      "category" : "Nachspeisen",
-      "price" : 1.0,
-      "studentPrice" : 1.0,
-      "employeePrice" : 1.2,
-      "guestPrice" : 1.6,
-      "dietary" : [ "ORGANIC", "VEGETARIAN" ]
-    }, {
-      "name" : "Obstsalat",
-      "category" : "Nachspeisen",
-      "price" : 1.6,
-      "studentPrice" : 1.6,
-      "employeePrice" : 1.8,
-      "guestPrice" : 2.0,
-      "dietary" : [ "VEGAN" ]
     } ]
   }, {
     "restaurantId" : "pomeranz",
@@ -199,53 +80,6 @@
       "dietary" : [ "VEGETARIAN" ]
     } ]
   }, {
-    "restaurantId" : "isapori",
-    "validFrom" : "2026-12-02",
-    "validUntil" : "2026-12-02",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://sapori-toscana.com/",
-    "items" : [ {
-      "name" : "Pizza Gurme",
-      "category" : "Hauptgerichte",
-      "price" : 15.7,
-      "description" : "Speck al crudo, Mascarpone, Nduja",
-      "dietary" : [ "PORK" ]
-    }, {
-      "name" : "Fussili al Pesto",
-      "category" : "Hauptgerichte",
-      "price" : 13.0,
-      "description" : "Öl, Parmesan, Knoblauch, Basilikum",
-      "dietary" : [ "VEGETARIAN" ]
-    }, {
-      "name" : "Fussili con Tonno Limone",
-      "category" : "Hauptgerichte",
-      "price" : 13.8,
-      "description" : "Öl, Butter, Kapern, Tonno, Zitronen",
-      "dietary" : [ "FISH" ]
-    } ]
-  }, {
-    "restaurantId" : "wilma-wunder",
-    "validFrom" : "2026-12-02",
-    "validUntil" : "2026-12-02",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://www.amadeusgo.de/selfordering/index/Ay7yoX/?table=aKstqjlQoGieF%2BygO0DbrVAqxTj2dSePdDHM%2FbwNRv3nngSZT4A%2BGPlXy3ghjVZP7B2hHaRD",
-    "items" : [ {
-      "name" : "Fleischpflanzerl mit Kartoffelpüree und Tomatensoße",
-      "category" : "Hauptgerichte",
-      "price" : 12.9,
-      "dietary" : [ "MEAT" ]
-    }, {
-      "name" : "Gnocchi mit Kürbis,Kräuter und Hackfleisch in Rahm",
-      "category" : "Hauptgerichte",
-      "price" : 12.9,
-      "dietary" : [ "MEAT" ]
-    }, {
-      "name" : "Flammkuchen mit Feta, Spinat, Zwiebel und Schmand",
-      "category" : "Hauptgerichte",
-      "price" : 11.9,
-      "dietary" : [ "VEGETARIAN" ]
-    } ]
-  }, {
     "restaurantId" : "uni-passau-mensa",
     "validFrom" : "2026-12-03",
     "validUntil" : "2026-12-03",
@@ -259,6 +93,30 @@
       "employeePrice" : 1.0,
       "guestPrice" : 1.5,
       "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Pizza Vegan",
+      "category" : "Hauptgerichte",
+      "price" : null,
+      "studentPrice" : null,
+      "employeePrice" : null,
+      "guestPrice" : null,
+      "dietary" : [ "VEGAN" ]
+    }, {
+      "name" : "Pizza Magherita",
+      "category" : "Hauptgerichte",
+      "price" : null,
+      "studentPrice" : null,
+      "employeePrice" : null,
+      "guestPrice" : null,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Pizza Regina",
+      "category" : "Hauptgerichte",
+      "price" : null,
+      "studentPrice" : null,
+      "employeePrice" : null,
+      "guestPrice" : null,
+      "dietary" : [ "PORK" ]
     }, {
       "name" : "Pasta Ratatouille",
       "category" : "Hauptgerichte",
@@ -332,14 +190,6 @@
       "guestPrice" : 1.6,
       "dietary" : [ "ORGANIC", "VEGETARIAN" ]
     }, {
-      "name" : "Erdbeer-Tiramisu",
-      "category" : "Nachspeisen",
-      "price" : 1.2,
-      "studentPrice" : 1.2,
-      "employeePrice" : 1.5,
-      "guestPrice" : 1.7,
-      "dietary" : [ "VEGETARIAN" ]
-    }, {
       "name" : "Sahnepudding - vegan",
       "category" : "Nachspeisen",
       "price" : 1.2,
@@ -347,6 +197,14 @@
       "employeePrice" : 1.5,
       "guestPrice" : 1.7,
       "dietary" : [ "VEGAN" ]
+    }, {
+      "name" : "Erdbeer-Tiramisu",
+      "category" : "Nachspeisen",
+      "price" : 1.2,
+      "studentPrice" : 1.2,
+      "employeePrice" : 1.5,
+      "guestPrice" : 1.7,
+      "dietary" : [ "VEGETARIAN" ]
     } ]
   }, {
     "restaurantId" : "pomeranz",
@@ -451,14 +309,6 @@
       "guestPrice" : 6.1,
       "dietary" : [ "VEGAN" ]
     }, {
-      "name" : "Apfel- und Blaubeerpfannkuchen mit Vanillesoße",
-      "category" : "Hauptgerichte",
-      "price" : 3.8,
-      "studentPrice" : 3.8,
-      "employeePrice" : 4.7,
-      "guestPrice" : 7.1,
-      "dietary" : [ "VEGETARIAN" ]
-    }, {
       "name" : "Frühlingsrolle mit Sweetchili und Basmatireis",
       "category" : "Hauptgerichte",
       "price" : 3.8,
@@ -466,6 +316,14 @@
       "employeePrice" : 4.7,
       "guestPrice" : 7.1,
       "dietary" : [ "VEGAN" ]
+    }, {
+      "name" : "Apfel- und Blaubeerpfannkuchen mit Vanillesoße",
+      "category" : "Hauptgerichte",
+      "price" : 3.8,
+      "studentPrice" : 3.8,
+      "employeePrice" : 4.7,
+      "guestPrice" : 7.1,
+      "dietary" : [ "VEGETARIAN" ]
     }, {
       "name" : "Seelachs \"Müllerin\" mit Petersilienkartoffeln",
       "category" : "Hauptgerichte",
@@ -491,7 +349,7 @@
       "guestPrice" : 2.0,
       "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "Buttergemüse",
+      "name" : "Pommes Dauphine",
       "category" : "Beilagen",
       "price" : 1.4,
       "studentPrice" : 1.4,
@@ -499,7 +357,7 @@
       "guestPrice" : 2.0,
       "dietary" : [ "GLUTEN_FREE", "VEGETARIAN" ]
     }, {
-      "name" : "Pommes Dauphine",
+      "name" : "Buttergemüse",
       "category" : "Beilagen",
       "price" : 1.4,
       "studentPrice" : 1.4,
@@ -648,14 +506,6 @@
       "guestPrice" : 7.1,
       "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
-      "name" : "Süßkartoffelwedges mit veganer Guacamole-Sourcream",
-      "category" : "Hauptgerichte",
-      "price" : 4.4,
-      "studentPrice" : 4.4,
-      "employeePrice" : 5.7,
-      "guestPrice" : 7.4,
-      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
-    }, {
       "name" : "Chicken Frites mit BBQ Sauce und Twister",
       "category" : "Hauptgerichte",
       "price" : 4.4,
@@ -663,6 +513,14 @@
       "employeePrice" : 5.7,
       "guestPrice" : 7.4,
       "dietary" : [ "POULTRY" ]
+    }, {
+      "name" : "Süßkartoffelwedges mit veganer Guacamole-Sourcream",
+      "category" : "Hauptgerichte",
+      "price" : 4.4,
+      "studentPrice" : 4.4,
+      "employeePrice" : 5.7,
+      "guestPrice" : 7.4,
+      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
       "name" : "Bio-Fiocchi",
       "category" : "Beilagen",
@@ -680,14 +538,6 @@
       "guestPrice" : 2.0,
       "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "Bayerisch Kraut",
-      "category" : "Beilagen",
-      "price" : 1.4,
-      "studentPrice" : 1.4,
-      "employeePrice" : 1.5,
-      "guestPrice" : 2.0,
-      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
-    }, {
       "name" : "Twister",
       "category" : "Beilagen",
       "price" : 1.4,
@@ -695,6 +545,14 @@
       "employeePrice" : 1.5,
       "guestPrice" : 2.0,
       "dietary" : [ "VEGAN" ]
+    }, {
+      "name" : "Bayerisch Kraut",
+      "category" : "Beilagen",
+      "price" : 1.4,
+      "studentPrice" : 1.4,
+      "employeePrice" : 1.5,
+      "guestPrice" : 2.0,
+      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
       "name" : "Heidelbeerquark",
       "category" : "Nachspeisen",
@@ -704,7 +562,7 @@
       "guestPrice" : 1.6,
       "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "Cheesecake-Creme",
+      "name" : "Schoko-Trüffel Creme",
       "category" : "Nachspeisen",
       "price" : 1.2,
       "studentPrice" : 1.2,
@@ -712,7 +570,7 @@
       "guestPrice" : 1.7,
       "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "Schoko-Trüffel Creme",
+      "name" : "Cheesecake-Creme",
       "category" : "Nachspeisen",
       "price" : 1.2,
       "studentPrice" : 1.2,
@@ -743,6 +601,14 @@
       "guestPrice" : 6.1,
       "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
+      "name" : "Paprika-Schweinegeschnetzeltes mit Herzoginkartoffeln",
+      "category" : "Hauptgerichte",
+      "price" : 4.4,
+      "studentPrice" : 4.4,
+      "employeePrice" : 5.7,
+      "guestPrice" : 7.4,
+      "dietary" : [ "GLUTEN_FREE", "PORK" ]
+    }, {
       "name" : "Tofusteak, Tomaten-Kokos-Spinat, Basmatireis",
       "category" : "Hauptgerichte",
       "price" : 4.4,
@@ -758,14 +624,6 @@
       "employeePrice" : 5.7,
       "guestPrice" : 7.4,
       "dietary" : [ "VEGETARIAN" ]
-    }, {
-      "name" : "Paprika-Schweinegeschnetzeltes mit Herzoginkartoffeln",
-      "category" : "Hauptgerichte",
-      "price" : 4.4,
-      "studentPrice" : 4.4,
-      "employeePrice" : 5.7,
-      "guestPrice" : 7.4,
-      "dietary" : [ "GLUTEN_FREE", "PORK" ]
     }, {
       "name" : "Reis mexikanische Art",
       "category" : "Beilagen",
@@ -783,7 +641,7 @@
       "guestPrice" : 2.0,
       "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "Herzoginkartoffeln",
+      "name" : "Feuerbohnen",
       "category" : "Beilagen",
       "price" : 1.4,
       "studentPrice" : 1.4,
@@ -791,7 +649,7 @@
       "guestPrice" : 2.0,
       "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
-      "name" : "Feuerbohnen",
+      "name" : "Herzoginkartoffeln",
       "category" : "Beilagen",
       "price" : 1.4,
       "studentPrice" : 1.4,
@@ -822,6 +680,109 @@
       "employeePrice" : 1.5,
       "guestPrice" : 1.7,
       "dietary" : [ "VEGETARIAN" ]
+    } ]
+  }, {
+    "restaurantId" : "uni-passau-mensa",
+    "validFrom" : "2026-12-09",
+    "validUntil" : "2026-12-09",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
+    "items" : [ {
+      "name" : "Selleriecremesuppe",
+      "category" : "Suppen",
+      "price" : 0.8,
+      "studentPrice" : 0.8,
+      "employeePrice" : 1.0,
+      "guestPrice" : 1.5,
+      "dietary" : [ "GLUTEN_FREE", "VEGETARIAN" ]
+    }, {
+      "name" : "Fusilli mit Zucchini",
+      "category" : "Hauptgerichte",
+      "price" : 2.3,
+      "studentPrice" : 2.3,
+      "employeePrice" : 3.3,
+      "guestPrice" : 6.1,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Bulgur-Pflanzerl mit Lauchgemüse",
+      "category" : "Hauptgerichte",
+      "price" : 3.3,
+      "studentPrice" : 3.3,
+      "employeePrice" : 4.1,
+      "guestPrice" : 6.7,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Spinat-Lasagne",
+      "category" : "Hauptgerichte",
+      "price" : 3.8,
+      "studentPrice" : 3.8,
+      "employeePrice" : 4.7,
+      "guestPrice" : 7.1,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Pariser Hähnchenschnitzel mit Zwiebelsoße und Kartoffelpüree",
+      "category" : "Hauptgerichte",
+      "price" : 5.5,
+      "studentPrice" : 5.5,
+      "employeePrice" : 6.7,
+      "guestPrice" : 8.2,
+      "dietary" : [ "POULTRY" ]
+    }, {
+      "name" : "Kartoffel-Kürbispüree",
+      "category" : "Beilagen",
+      "price" : 1.2,
+      "studentPrice" : 1.2,
+      "employeePrice" : 1.4,
+      "guestPrice" : 1.9,
+      "dietary" : [ "GLUTEN_FREE", "VEGETARIAN" ]
+    }, {
+      "name" : "Gemischter Salat",
+      "category" : "Beilagen",
+      "price" : 1.3,
+      "studentPrice" : 1.3,
+      "employeePrice" : 1.5,
+      "guestPrice" : 2.0,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Gemüsecocktail Couscous",
+      "category" : "Beilagen",
+      "price" : 1.4,
+      "studentPrice" : 1.4,
+      "employeePrice" : 1.5,
+      "guestPrice" : 2.0,
+      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
+    }, {
+      "name" : "Kroketten",
+      "category" : "Beilagen",
+      "price" : 1.4,
+      "studentPrice" : 1.4,
+      "employeePrice" : 1.5,
+      "guestPrice" : 2.0,
+      "dietary" : [ "VEGAN" ]
+    }, {
+      "name" : "Aprikosenjoghurt - vegan",
+      "category" : "Nachspeisen",
+      "price" : 1.0,
+      "studentPrice" : 1.0,
+      "employeePrice" : 1.2,
+      "guestPrice" : 1.6,
+      "dietary" : [ "VEGAN" ]
+    }, {
+      "name" : "Fruchtzauber",
+      "category" : "Nachspeisen",
+      "price" : 1.2,
+      "studentPrice" : 1.2,
+      "employeePrice" : 1.5,
+      "guestPrice" : 1.7,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Panna Cotta mit Fruchtspiegel",
+      "category" : "Nachspeisen",
+      "price" : 1.2,
+      "studentPrice" : 1.2,
+      "employeePrice" : 1.5,
+      "guestPrice" : 1.7,
+      "dietary" : [ "BEEF" ]
     } ]
   } ]
 }
