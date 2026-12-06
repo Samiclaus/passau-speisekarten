@@ -21,6 +21,32 @@
     "address" : "Bratfischwinkel 5, 94032 Passau",
     "sourceUrl" : "https://www.restaurant-pomeranz.de/Speisekarte/",
     "openingHours" : {
+      "sourceUrl" : "https://www.restaurant-pomeranz.de/Speisekarte/",
+      "seasonalRuleNote" : "Laut offizieller Website gelten an Feiertagen ebenfalls 11:30–14:00 und 17:30–23:00 Uhr. Sondertermine bitte anhand der Website prüfen.",
+      "regularServiceHours" : {
+        "MONDAY" : [ ],
+        "TUESDAY" : [ {
+          "from" : "11:30",
+          "to" : "14:00"
+        } ],
+        "WEDNESDAY" : [ {
+          "from" : "11:30",
+          "to" : "14:00"
+        } ],
+        "THURSDAY" : [ {
+          "from" : "11:30",
+          "to" : "14:00"
+        } ],
+        "FRIDAY" : [ {
+          "from" : "11:30",
+          "to" : "14:00"
+        } ],
+        "SATURDAY" : [ {
+          "from" : "11:30",
+          "to" : "14:00"
+        } ],
+        "SUNDAY" : [ ]
+      },
       "regularOpeningHours" : {
         "MONDAY" : [ ],
         "TUESDAY" : [ {
@@ -60,32 +86,6 @@
         } ],
         "SUNDAY" : [ ]
       },
-      "regularServiceHours" : {
-        "MONDAY" : [ ],
-        "TUESDAY" : [ {
-          "from" : "11:30",
-          "to" : "14:00"
-        } ],
-        "WEDNESDAY" : [ {
-          "from" : "11:30",
-          "to" : "14:00"
-        } ],
-        "THURSDAY" : [ {
-          "from" : "11:30",
-          "to" : "14:00"
-        } ],
-        "FRIDAY" : [ {
-          "from" : "11:30",
-          "to" : "14:00"
-        } ],
-        "SATURDAY" : [ {
-          "from" : "11:30",
-          "to" : "14:00"
-        } ],
-        "SUNDAY" : [ ]
-      },
-      "seasonalRuleNote" : "Laut offizieller Website gelten an Feiertagen ebenfalls 11:30–14:00 und 17:30–23:00 Uhr. Sondertermine bitte anhand der Website prüfen.",
-      "sourceUrl" : "https://www.restaurant-pomeranz.de/Speisekarte/",
       "exceptions" : [ ]
     },
     "menuPdfUrl" : "https://www.restaurant-pomeranz.de/.cm4all/uproc.php/0/2026-12-01-Mittagskarte.pdf?cdp=a&_=1a22d4bc0c8"
