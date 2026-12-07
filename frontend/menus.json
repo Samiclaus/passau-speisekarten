@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 1,
-  "generatedAt" : "2026-12-06T18:35:33.573214936+01:00",
+  "generatedAt" : "2026-12-07T19:46:18.115304119+01:00",
   "menus" : [ {
     "restaurantId" : "pomeranz",
     "validFrom" : "2026-12-01",
@@ -22,23 +22,6 @@
       "price" : 13.9,
       "description" : "Ofenkartoffeln / Zwiebelsoße",
       "dietary" : [ "POULTRY" ]
-    } ]
-  }, {
-    "restaurantId" : "goldenes-schiff",
-    "validFrom" : "2026-12-01",
-    "validUntil" : "2026-12-01",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://goldenesschiff.de/sonstiges/mittagsangebote",
-    "items" : [ {
-      "name" : "Pulled Pork Burger mit Pommes",
-      "category" : "Hauptgerichte",
-      "price" : 11.80,
-      "dietary" : [ "PORK" ]
-    }, {
-      "name" : "Rahmschwammerl mit Semmelknödel",
-      "category" : "Hauptgerichte",
-      "price" : 11.80,
-      "dietary" : [ "VEGETARIAN" ]
     } ]
   }, {
     "restaurantId" : "pomeranz",
@@ -69,14 +52,14 @@
     "status" : "CURRENT",
     "sourceUrl" : "https://goldenesschiff.de/sonstiges/mittagsangebote",
     "items" : [ {
-      "name" : "Pulled Pork Burger mit Pommes",
+      "name" : "Tagliatelle al Ragout",
       "category" : "Hauptgerichte",
-      "price" : 11.80,
-      "dietary" : [ "PORK" ]
+      "price" : 11.8,
+      "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "Spaghetti mit Linsen-Gemüsebolognese (veggie)",
+      "name" : "Brokkoli-Kartoffelgratin mit Salatgarnitur",
       "category" : "Hauptgerichte",
-      "price" : 11.80,
+      "price" : 11.8,
       "dietary" : [ "VEGETARIAN" ]
     } ]
   }, {
@@ -108,55 +91,14 @@
     "status" : "CURRENT",
     "sourceUrl" : "https://goldenesschiff.de/sonstiges/mittagsangebote",
     "items" : [ {
-      "name" : "Schnitzel Wiener Art mit hausgemachten Kartoffelsalat",
+      "name" : "Tagliatelle al Ragout",
       "category" : "Hauptgerichte",
-      "price" : 11.80,
+      "price" : 11.8,
       "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "Spaghetti mit Linsen-Gemüsebolognese (veggie)",
+      "name" : "Hirse - Gemüsepflanzerl mit Joghurtsauce und Salatgarnitur",
       "category" : "Hauptgerichte",
-      "price" : 11.80,
-      "dietary" : [ "VEGETARIAN" ]
-    } ]
-  }, {
-    "restaurantId" : "isapori",
-    "validFrom" : "2026-12-04",
-    "validUntil" : "2026-12-04",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://sapori-toscana.com/",
-    "items" : [ {
-      "name" : "Pizza Nduja",
-      "category" : "Hauptgerichte",
-      "price" : 14.0,
-      "description" : "Nduja, Oliven, Peperoni, kapern",
-      "dietary" : [ "PORK" ]
-    }, {
-      "name" : "Pollo al forno in sugo di pomodoro",
-      "category" : "Hauptgerichte",
-      "price" : 13.7,
-      "description" : "",
-      "dietary" : [ "POULTRY" ]
-    } ]
-  }, {
-    "restaurantId" : "wilma-wunder",
-    "validFrom" : "2026-12-04",
-    "validUntil" : "2026-12-04",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://www.amadeusgo.de/selfordering/index/Ay7yoX/?table=aKstqjlQoGieF%2BygO0DbrVAqxTj2dSePdDHM%2FbwNRv3nngSZT4A%2BGPlXy3ghjVZP7B2hHaRD",
-    "items" : [ {
-      "name" : "Fleischpflanzerl mit Kartoffelpüree und Tomatensoße",
-      "category" : "Hauptgerichte",
-      "price" : 12.9,
-      "dietary" : [ "MEAT" ]
-    }, {
-      "name" : "Gnocchi mit Kürbis,Kräuter und Hackfleisch in Rahm",
-      "category" : "Hauptgerichte",
-      "price" : 12.9,
-      "dietary" : [ "MEAT" ]
-    }, {
-      "name" : "Flammkuchen mit Feta, Spinat, Zwiebel und Schmand",
-      "category" : "Hauptgerichte",
-      "price" : 11.9,
+      "price" : 11.8,
       "dietary" : [ "VEGETARIAN" ]
     } ]
   }, {
@@ -188,23 +130,33 @@
     "status" : "CURRENT",
     "sourceUrl" : "https://goldenesschiff.de/sonstiges/mittagsangebote",
     "items" : [ {
-      "name" : "Gebackenes Seelachsfilet mit Remouladensoße und Salzkartoffeln",
+      "name" : "Linseneintopf mit Debreziner",
       "category" : "Hauptgerichte",
-      "price" : 11.80,
+      "price" : 11.8,
       "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "In Weinteig gebackene Auberginen mit Joghurtdip und Salatgarnitur",
+      "name" : "Linsencurry mit Reis (vegan)",
       "category" : "Hauptgerichte",
-      "price" : 11.80,
-      "dietary" : [ "VEGETARIAN" ]
+      "price" : 11.8,
+      "dietary" : [ "VEGAN", "VEGETARIAN" ]
     } ]
   }, {
-    "restaurantId" : "uni-passau-mensa",
-    "validFrom" : "2026-12-06",
-    "validUntil" : "2026-12-06",
+    "restaurantId" : "goldenes-schiff",
+    "validFrom" : "2026-12-05",
+    "validUntil" : "2026-12-05",
     "status" : "CURRENT",
-    "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
-    "items" : [ ]
+    "sourceUrl" : "https://goldenesschiff.de/sonstiges/mittagsangebote",
+    "items" : [ {
+      "name" : "Gebackenes Seelachsfilet mit Remouladensoße und Salzkartoffeln",
+      "category" : "Hauptgerichte",
+      "price" : 11.8,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Linsencurry mit Reis (vegan)",
+      "category" : "Hauptgerichte",
+      "price" : 11.8,
+      "dietary" : [ "VEGAN", "VEGETARIAN" ]
+    } ]
   }, {
     "restaurantId" : "uni-passau-mensa",
     "validFrom" : "2026-12-07",
@@ -219,14 +171,6 @@
       "employeePrice" : 1.0,
       "guestPrice" : 1.5,
       "dietary" : [ "GLUTEN_FREE", "VEGETARIAN" ]
-    }, {
-      "name" : "Tiroler Gröstl",
-      "category" : "Hauptgerichte",
-      "price" : 2.3,
-      "studentPrice" : 2.3,
-      "employeePrice" : 3.3,
-      "guestPrice" : 6.1,
-      "dietary" : [ "BEEF", "PORK" ]
     }, {
       "name" : "Gemüse Paella",
       "category" : "Hauptgerichte",
@@ -252,13 +196,45 @@
       "guestPrice" : 7.4,
       "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
-      "name" : "Bio-Fiocchi",
+      "name" : "Hähnchen Kürbisschnitzel mit Pommes",
+      "category" : "Hauptgerichte",
+      "price" : 5.5,
+      "studentPrice" : 5.5,
+      "employeePrice" : 6.7,
+      "guestPrice" : 8.2,
+      "dietary" : [ "POULTRY" ]
+    }, {
+      "name" : "Pizza Margherita",
+      "category" : "Hauptgerichte",
+      "price" : 6.7,
+      "studentPrice" : 6.7,
+      "employeePrice" : 7.1,
+      "guestPrice" : 7.1,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Pizza Vegan",
+      "category" : "Hauptgerichte",
+      "price" : 8.1,
+      "studentPrice" : 8.1,
+      "employeePrice" : 8.6,
+      "guestPrice" : 8.6,
+      "dietary" : [ "VEGAN" ]
+    }, {
+      "name" : "Pizza Diavolo",
+      "category" : "Hauptgerichte",
+      "price" : 9.0,
+      "studentPrice" : 9.0,
+      "employeePrice" : 9.5,
+      "guestPrice" : 9.5,
+      "dietary" : [ "PORK" ]
+    }, {
+      "name" : "Kräuterkartoffeln",
       "category" : "Beilagen",
       "price" : 1.2,
       "studentPrice" : 1.2,
       "employeePrice" : 1.4,
       "guestPrice" : 1.9,
-      "dietary" : [ "ORGANIC", "VEGAN" ]
+      "dietary" : [ "VEGETARIAN" ]
     }, {
       "name" : "Gemischter Salat",
       "category" : "Beilagen",
@@ -276,6 +252,14 @@
       "guestPrice" : 2.0,
       "dietary" : [ "VEGAN" ]
     }, {
+      "name" : "Kartoffelsalat",
+      "category" : "Beilagen",
+      "price" : 1.4,
+      "studentPrice" : 1.4,
+      "employeePrice" : 1.5,
+      "guestPrice" : 2.0,
+      "dietary" : [ "VEGAN" ]
+    }, {
       "name" : "Bayerisch Kraut",
       "category" : "Beilagen",
       "price" : 1.4,
@@ -284,12 +268,20 @@
       "guestPrice" : 2.0,
       "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
-      "name" : "Heidelbeerquark",
+      "name" : "Stracciatellaquark",
       "category" : "Nachspeisen",
       "price" : 0.9,
       "studentPrice" : 0.9,
       "employeePrice" : 1.1,
       "guestPrice" : 1.6,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Schoko-Trüffel Creme",
+      "category" : "Nachspeisen",
+      "price" : 1.2,
+      "studentPrice" : 1.2,
+      "employeePrice" : 1.5,
+      "guestPrice" : 1.7,
       "dietary" : [ "VEGETARIAN" ]
     }, {
       "name" : "Cheesecake-Creme",
@@ -299,13 +291,46 @@
       "employeePrice" : 1.5,
       "guestPrice" : 1.7,
       "dietary" : [ "VEGETARIAN" ]
+    } ]
+  }, {
+    "restaurantId" : "isapori",
+    "validFrom" : "2026-12-07",
+    "validUntil" : "2026-12-07",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://sapori-toscana.com/",
+    "items" : [ {
+      "name" : "Spaghettoni Nduja",
+      "category" : "Hauptgerichte",
+      "price" : 13.0,
+      "description" : "Zwiebeln, Pomodoro, Nduja, Öl",
+      "dietary" : [ "PORK" ]
     }, {
-      "name" : "Schoko-Trüffel Creme",
-      "category" : "Nachspeisen",
-      "price" : 1.2,
-      "studentPrice" : 1.2,
-      "employeePrice" : 1.5,
-      "guestPrice" : 1.7,
+      "name" : "Malfatti Ricotta – Spinat",
+      "category" : "Hauptgerichte",
+      "price" : 12.5,
+      "description" : "Spinat-Ricotta-Nocken",
+      "dietary" : [ "VEGETARIAN" ]
+    } ]
+  }, {
+    "restaurantId" : "wilma-wunder",
+    "validFrom" : "2026-12-07",
+    "validUntil" : "2026-12-07",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.amadeusgo.de/selfordering/index/Ay7yoX/?table=aKstqjlQoGieF%2BygO0DbrVAqxTj2dSePdDHM%2FbwNRv3nngSZT4A%2BGPlXy3ghjVZP7B2hHaRD",
+    "items" : [ {
+      "name" : "Fleischpflanzerl mit Kartoffelpüree und Tomatensoße",
+      "category" : "Hauptgerichte",
+      "price" : 12.9,
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Gnocchi mit Kürbis,Kräuter und Hackfleisch in Rahm",
+      "category" : "Hauptgerichte",
+      "price" : 12.9,
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Flammkuchen mit Feta, Spinat, Zwiebel und Schmand",
+      "category" : "Hauptgerichte",
+      "price" : 11.9,
       "dietary" : [ "VEGETARIAN" ]
     } ]
   }, {
@@ -323,6 +348,30 @@
       "guestPrice" : 1.5,
       "dietary" : [ "VEGETARIAN" ]
     }, {
+      "name" : "Pizza Magherita",
+      "category" : "Hauptgerichte",
+      "price" : null,
+      "studentPrice" : null,
+      "employeePrice" : null,
+      "guestPrice" : null,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Pizza Salami",
+      "category" : "Hauptgerichte",
+      "price" : null,
+      "studentPrice" : null,
+      "employeePrice" : null,
+      "guestPrice" : null,
+      "dietary" : [ "PORK" ]
+    }, {
+      "name" : "Pizza Vegan",
+      "category" : "Hauptgerichte",
+      "price" : null,
+      "studentPrice" : null,
+      "employeePrice" : null,
+      "guestPrice" : null,
+      "dietary" : [ "VEGAN" ]
+    }, {
       "name" : "veganes Tomaten-Basilikum Risotto",
       "category" : "Hauptgerichte",
       "price" : 2.3,
@@ -330,14 +379,6 @@
       "employeePrice" : 3.3,
       "guestPrice" : 6.1,
       "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
-    }, {
-      "name" : "Gebackener Hirtenkäse auf Couscous",
-      "category" : "Hauptgerichte",
-      "price" : 4.4,
-      "studentPrice" : 4.4,
-      "employeePrice" : 5.7,
-      "guestPrice" : 7.4,
-      "dietary" : [ "VEGETARIAN" ]
     }, {
       "name" : "Paprika-Schweinegeschnetzeltes mit Herzoginkartoffeln",
       "category" : "Hauptgerichte",
@@ -347,6 +388,14 @@
       "guestPrice" : 7.4,
       "dietary" : [ "GLUTEN_FREE", "PORK" ]
     }, {
+      "name" : "Gebackener Hirtenkäse auf Couscous",
+      "category" : "Hauptgerichte",
+      "price" : 4.4,
+      "studentPrice" : 4.4,
+      "employeePrice" : 5.7,
+      "guestPrice" : 7.4,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
       "name" : "Tofusteak, Tomaten-Kokos-Spinat, Basmatireis",
       "category" : "Hauptgerichte",
       "price" : 4.4,
@@ -355,13 +404,13 @@
       "guestPrice" : 7.4,
       "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
-      "name" : "Reis mexikanische Art",
+      "name" : "Bio-Basmatireis",
       "category" : "Beilagen",
       "price" : 1.2,
       "studentPrice" : 1.2,
       "employeePrice" : 1.4,
       "guestPrice" : 1.9,
-      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
+      "dietary" : [ "GLUTEN_FREE", "ORGANIC", "VEGAN" ]
     }, {
       "name" : "Gemischter Salat",
       "category" : "Beilagen",
@@ -371,7 +420,7 @@
       "guestPrice" : 2.0,
       "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "Feuerbohnen",
+      "name" : "Herzoginkartoffeln",
       "category" : "Beilagen",
       "price" : 1.4,
       "studentPrice" : 1.4,
@@ -379,7 +428,7 @@
       "guestPrice" : 2.0,
       "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
-      "name" : "Herzoginkartoffeln",
+      "name" : "Feuerbohnen",
       "category" : "Beilagen",
       "price" : 1.4,
       "studentPrice" : 1.4,
@@ -409,6 +458,47 @@
       "studentPrice" : 1.2,
       "employeePrice" : 1.5,
       "guestPrice" : 1.7,
+      "dietary" : [ "VEGETARIAN" ]
+    } ]
+  }, {
+    "restaurantId" : "isapori",
+    "validFrom" : "2026-12-08",
+    "validUntil" : "2026-12-08",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://sapori-toscana.com/",
+    "items" : [ {
+      "name" : "Farfale con panna e salmone",
+      "category" : "Hauptgerichte",
+      "price" : 15.0,
+      "description" : "Butter, Sahne, Lachsfilet",
+      "dietary" : [ "FISH" ]
+    }, {
+      "name" : "Fagioli con Salsicia Italiana",
+      "category" : "Hauptgerichte",
+      "price" : 14.0,
+      "description" : "Zwiebeln, Karotten, Pomodori, Salsicia, Sellerie, Canelini Bohenen",
+      "dietary" : [ "PORK" ]
+    } ]
+  }, {
+    "restaurantId" : "wilma-wunder",
+    "validFrom" : "2026-12-08",
+    "validUntil" : "2026-12-08",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.amadeusgo.de/selfordering/index/Ay7yoX/?table=aKstqjlQoGieF%2BygO0DbrVAqxTj2dSePdDHM%2FbwNRv3nngSZT4A%2BGPlXy3ghjVZP7B2hHaRD",
+    "items" : [ {
+      "name" : "Fleischpflanzerl mit Kartoffelpüree und Tomatensoße",
+      "category" : "Hauptgerichte",
+      "price" : 12.9,
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Gnocchi mit Kürbis,Kräuter und Hackfleisch in Rahm",
+      "category" : "Hauptgerichte",
+      "price" : 12.9,
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Flammkuchen mit Feta, Spinat, Zwiebel und Schmand",
+      "category" : "Hauptgerichte",
+      "price" : 11.9,
       "dietary" : [ "VEGETARIAN" ]
     } ]
   }, {
@@ -498,6 +588,14 @@
       "guestPrice" : 1.6,
       "dietary" : [ "VEGAN" ]
     }, {
+      "name" : "Fruchtzauber",
+      "category" : "Nachspeisen",
+      "price" : 1.2,
+      "studentPrice" : 1.2,
+      "employeePrice" : 1.5,
+      "guestPrice" : 1.7,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
       "name" : "Panna Cotta mit Fruchtspiegel",
       "category" : "Nachspeisen",
       "price" : 1.2,
@@ -505,13 +603,52 @@
       "employeePrice" : 1.5,
       "guestPrice" : 1.7,
       "dietary" : [ "BEEF" ]
+    } ]
+  }, {
+    "restaurantId" : "isapori",
+    "validFrom" : "2026-12-09",
+    "validUntil" : "2026-12-09",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://sapori-toscana.com/",
+    "items" : [ {
+      "name" : "Pizza Gurme",
+      "category" : "Hauptgerichte",
+      "price" : 15.7,
+      "description" : "Speck al crudo, Mascarpone, Nduja",
+      "dietary" : [ "PORK" ]
     }, {
-      "name" : "Fruchtzauber",
-      "category" : "Nachspeisen",
-      "price" : 1.2,
-      "studentPrice" : 1.2,
-      "employeePrice" : 1.5,
-      "guestPrice" : 1.7,
+      "name" : "Fussili al Pesto",
+      "category" : "Hauptgerichte",
+      "price" : 13.0,
+      "description" : "Öl, Parmesan, Knoblauch, Basilikum",
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Fussili con Tonno Limone",
+      "category" : "Hauptgerichte",
+      "price" : 13.8,
+      "description" : "Öl, Butter, Kapern, Tonno, Zitronen",
+      "dietary" : [ "FISH" ]
+    } ]
+  }, {
+    "restaurantId" : "wilma-wunder",
+    "validFrom" : "2026-12-09",
+    "validUntil" : "2026-12-09",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.amadeusgo.de/selfordering/index/Ay7yoX/?table=aKstqjlQoGieF%2BygO0DbrVAqxTj2dSePdDHM%2FbwNRv3nngSZT4A%2BGPlXy3ghjVZP7B2hHaRD",
+    "items" : [ {
+      "name" : "Fleischpflanzerl mit Kartoffelpüree und Tomatensoße",
+      "category" : "Hauptgerichte",
+      "price" : 12.9,
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Gnocchi mit Kürbis,Kräuter und Hackfleisch in Rahm",
+      "category" : "Hauptgerichte",
+      "price" : 12.9,
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Flammkuchen mit Feta, Spinat, Zwiebel und Schmand",
+      "category" : "Hauptgerichte",
+      "price" : 11.9,
       "dietary" : [ "VEGETARIAN" ]
     } ]
   }, {
@@ -577,7 +714,7 @@
       "guestPrice" : 2.0,
       "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "Ratatouille",
+      "name" : "Pikante Kartoffeln",
       "category" : "Beilagen",
       "price" : 1.4,
       "studentPrice" : 1.4,
@@ -585,7 +722,7 @@
       "guestPrice" : 2.0,
       "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
-      "name" : "Pikante Kartoffeln",
+      "name" : "Ratatouille",
       "category" : "Beilagen",
       "price" : 1.4,
       "studentPrice" : 1.4,
@@ -615,6 +752,47 @@
       "studentPrice" : 1.2,
       "employeePrice" : 1.5,
       "guestPrice" : 1.7,
+      "dietary" : [ "VEGETARIAN" ]
+    } ]
+  }, {
+    "restaurantId" : "isapori",
+    "validFrom" : "2026-12-10",
+    "validUntil" : "2026-12-10",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://sapori-toscana.com/",
+    "items" : [ {
+      "name" : "Tortelini Di carne in brodo Vegetale von Facaccia",
+      "category" : "Hauptgerichte",
+      "price" : 12.0,
+      "description" : "",
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Penne al Ragu oder Tomatensauce",
+      "category" : "Hauptgerichte",
+      "price" : 13.0,
+      "description" : "",
+      "dietary" : [ "MEAT" ]
+    } ]
+  }, {
+    "restaurantId" : "wilma-wunder",
+    "validFrom" : "2026-12-10",
+    "validUntil" : "2026-12-10",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.amadeusgo.de/selfordering/index/Ay7yoX/?table=aKstqjlQoGieF%2BygO0DbrVAqxTj2dSePdDHM%2FbwNRv3nngSZT4A%2BGPlXy3ghjVZP7B2hHaRD",
+    "items" : [ {
+      "name" : "Fleischpflanzerl mit Kartoffelpüree und Tomatensoße",
+      "category" : "Hauptgerichte",
+      "price" : 12.9,
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Gnocchi mit Kürbis,Kräuter und Hackfleisch in Rahm",
+      "category" : "Hauptgerichte",
+      "price" : 12.9,
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Flammkuchen mit Feta, Spinat, Zwiebel und Schmand",
+      "category" : "Hauptgerichte",
+      "price" : 11.9,
       "dietary" : [ "VEGETARIAN" ]
     } ]
   }, {
@@ -713,9 +891,57 @@
       "dietary" : [ "VEGETARIAN" ]
     } ]
   }, {
+    "restaurantId" : "isapori",
+    "validFrom" : "2026-12-11",
+    "validUntil" : "2026-12-11",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://sapori-toscana.com/",
+    "items" : [ {
+      "name" : "Pizza Nduja",
+      "category" : "Hauptgerichte",
+      "price" : 14.0,
+      "description" : "Nduja, Oliven, Peperoni, kapern",
+      "dietary" : [ "PORK" ]
+    }, {
+      "name" : "Pollo al forno in sugo di pomodoro",
+      "category" : "Hauptgerichte",
+      "price" : 13.7,
+      "description" : "",
+      "dietary" : [ "POULTRY" ]
+    } ]
+  }, {
+    "restaurantId" : "wilma-wunder",
+    "validFrom" : "2026-12-11",
+    "validUntil" : "2026-12-11",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.amadeusgo.de/selfordering/index/Ay7yoX/?table=aKstqjlQoGieF%2BygO0DbrVAqxTj2dSePdDHM%2FbwNRv3nngSZT4A%2BGPlXy3ghjVZP7B2hHaRD",
+    "items" : [ {
+      "name" : "Fleischpflanzerl mit Kartoffelpüree und Tomatensoße",
+      "category" : "Hauptgerichte",
+      "price" : 12.9,
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Gnocchi mit Kürbis,Kräuter und Hackfleisch in Rahm",
+      "category" : "Hauptgerichte",
+      "price" : 12.9,
+      "dietary" : [ "MEAT" ]
+    }, {
+      "name" : "Flammkuchen mit Feta, Spinat, Zwiebel und Schmand",
+      "category" : "Hauptgerichte",
+      "price" : 11.9,
+      "dietary" : [ "VEGETARIAN" ]
+    } ]
+  }, {
     "restaurantId" : "uni-passau-mensa",
     "validFrom" : "2026-12-12",
     "validUntil" : "2026-12-12",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
+    "items" : [ ]
+  }, {
+    "restaurantId" : "uni-passau-mensa",
+    "validFrom" : "2026-12-13",
+    "validUntil" : "2026-12-13",
     "status" : "CURRENT",
     "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
     "items" : [ ]
