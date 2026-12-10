@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 1,
-  "generatedAt" : "2026-12-10T00:48:58.234399573+01:00",
+  "generatedAt" : "2026-12-10T23:09:44.430269268+01:00",
   "menus" : [ {
     "restaurantId" : "goldenes-schiff",
     "validFrom" : "2026-12-02",
@@ -136,6 +136,14 @@
       "guestPrice" : 6.1,
       "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
+      "name" : "Chili con Soja mit Baguette",
+      "category" : "Hauptgerichte",
+      "price" : 3.8,
+      "studentPrice" : 3.8,
+      "employeePrice" : 4.7,
+      "guestPrice" : 7.1,
+      "dietary" : [ "VEGAN" ]
+    }, {
       "name" : "Maultaschen mit Pilzfüllung und buntem Gemüse",
       "category" : "Hauptgerichte",
       "price" : 3.8,
@@ -152,7 +160,7 @@
       "guestPrice" : 7.1,
       "dietary" : [ "GLUTEN_FREE", "PORK" ]
     }, {
-      "name" : "Putenschnitzel in Champignonrahmsoße mit Bio-Nudeln",
+      "name" : "Putenschnitzel in Champignonrahmsoße mit Pasta",
       "category" : "Hauptgerichte",
       "price" : 5.5,
       "studentPrice" : 5.5,
@@ -160,13 +168,37 @@
       "guestPrice" : 8.2,
       "dietary" : [ "POULTRY" ]
     }, {
-      "name" : "Tagliatelle",
+      "name" : "Pizza Magherita",
+      "category" : "Hauptgerichte",
+      "price" : 6.7,
+      "studentPrice" : 6.7,
+      "employeePrice" : 7.1,
+      "guestPrice" : 7.1,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Pizza Vegan",
+      "category" : "Hauptgerichte",
+      "price" : 8.1,
+      "studentPrice" : 8.1,
+      "employeePrice" : 8.6,
+      "guestPrice" : 8.6,
+      "dietary" : [ "VEGAN" ]
+    }, {
+      "name" : "Pizza Ruccola",
+      "category" : "Hauptgerichte",
+      "price" : 8.9,
+      "studentPrice" : 8.9,
+      "employeePrice" : 9.4,
+      "guestPrice" : 9.4,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Bio-Fiocchi",
       "category" : "Beilagen",
       "price" : 1.2,
       "studentPrice" : 1.2,
       "employeePrice" : 1.4,
       "guestPrice" : 1.9,
-      "dietary" : [ "VEGAN" ]
+      "dietary" : [ "ORGANIC", "VEGAN" ]
     }, {
       "name" : "Gemischter Salat",
       "category" : "Beilagen",
@@ -176,6 +208,22 @@
       "guestPrice" : 2.0,
       "dietary" : [ "VEGETARIAN" ]
     }, {
+      "name" : "Pikante Kartoffeln",
+      "category" : "Beilagen",
+      "price" : 1.4,
+      "studentPrice" : 1.4,
+      "employeePrice" : 1.5,
+      "guestPrice" : 2.0,
+      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
+    }, {
+      "name" : "Bunter Kartoffelsalat",
+      "category" : "Beilagen",
+      "price" : 1.4,
+      "studentPrice" : 1.4,
+      "employeePrice" : 1.5,
+      "guestPrice" : 2.0,
+      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
+    }, {
       "name" : "Ratatouille",
       "category" : "Beilagen",
       "price" : 1.4,
@@ -184,13 +232,13 @@
       "guestPrice" : 2.0,
       "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
-      "name" : "Pikante Kartoffeln",
+      "name" : "Salat Buffet",
       "category" : "Beilagen",
-      "price" : 1.4,
-      "studentPrice" : 1.4,
-      "employeePrice" : 1.5,
-      "guestPrice" : 2.0,
-      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
+      "price" : 3.4,
+      "studentPrice" : 3.4,
+      "employeePrice" : 3.9,
+      "guestPrice" : 4.6,
+      "dietary" : [ "VEGETARIAN" ]
     }, {
       "name" : "Brombeerjoghurt",
       "category" : "Nachspeisen",
@@ -200,6 +248,14 @@
       "guestPrice" : 1.6,
       "dietary" : [ "VEGETARIAN" ]
     }, {
+      "name" : "Bio-Vanillejoghurt",
+      "category" : "Nachspeisen",
+      "price" : 1.0,
+      "studentPrice" : 1.0,
+      "employeePrice" : 1.2,
+      "guestPrice" : 1.6,
+      "dietary" : [ "ORGANIC", "VEGETARIAN" ]
+    }, {
       "name" : "Creme Caramel",
       "category" : "Nachspeisen",
       "price" : 1.2,
@@ -208,7 +264,7 @@
       "guestPrice" : 1.7,
       "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "Blutorangen Creme",
+      "name" : "Erdbeer Rhabarber Creme",
       "category" : "Nachspeisen",
       "price" : 1.2,
       "studentPrice" : 1.2,
@@ -466,14 +522,6 @@
       "guestPrice" : 1.5,
       "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
-      "name" : "Broccoli Nudelauflauf mit Tofu\"Bacon\"",
-      "category" : "Hauptgerichte",
-      "price" : 2.3,
-      "studentPrice" : 2.3,
-      "employeePrice" : 3.3,
-      "guestPrice" : 6.1,
-      "dietary" : [ "VEGAN" ]
-    }, {
       "name" : "Vollkornröstling mit Gemüse",
       "category" : "Hauptgerichte",
       "price" : 2.3,
@@ -481,6 +529,14 @@
       "employeePrice" : 3.3,
       "guestPrice" : 6.1,
       "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Broccoli Nudelauflauf mit Tofu\"Bacon\"",
+      "category" : "Hauptgerichte",
+      "price" : 2.3,
+      "studentPrice" : 2.3,
+      "employeePrice" : 3.3,
+      "guestPrice" : 6.1,
+      "dietary" : [ "VEGAN" ]
     }, {
       "name" : "Rahmschwammerl mit Semmelknödel",
       "category" : "Hauptgerichte",
@@ -680,6 +736,14 @@
       "guestPrice" : 6.1,
       "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
+      "name" : "Vegetarischer Cheeseburger mit Birne-Roter Bete Dip",
+      "category" : "Hauptgerichte",
+      "price" : 4.4,
+      "studentPrice" : 4.4,
+      "employeePrice" : 5.7,
+      "guestPrice" : 7.4,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
       "name" : "Seelachs paniert mit Dillmayonaise und Salzkartoffeln",
       "category" : "Hauptgerichte",
       "price" : 4.4,
@@ -695,14 +759,6 @@
       "employeePrice" : 5.7,
       "guestPrice" : 7.4,
       "dietary" : [ "PORK" ]
-    }, {
-      "name" : "Vegetarischer Cheeseburger mit Birne-Roter Bete Dip",
-      "category" : "Hauptgerichte",
-      "price" : 4.4,
-      "studentPrice" : 4.4,
-      "employeePrice" : 5.7,
-      "guestPrice" : 7.4,
-      "dietary" : [ "VEGETARIAN" ]
     }, {
       "name" : "Reis Djuvec Art",
       "category" : "Beilagen",
@@ -720,14 +776,6 @@
       "guestPrice" : 2.0,
       "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "Schwarzwurzelgemüse",
-      "category" : "Beilagen",
-      "price" : 1.4,
-      "studentPrice" : 1.4,
-      "employeePrice" : 1.5,
-      "guestPrice" : 2.0,
-      "dietary" : [ "GLUTEN_FREE", "VEGETARIAN" ]
-    }, {
       "name" : "Pommes frites",
       "category" : "Beilagen",
       "price" : 1.4,
@@ -736,13 +784,13 @@
       "guestPrice" : 2.0,
       "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
-      "name" : "Mango Joghurt - vegan",
-      "category" : "Nachspeisen",
-      "price" : 1.0,
-      "studentPrice" : 1.0,
-      "employeePrice" : 1.2,
-      "guestPrice" : 1.6,
-      "dietary" : [ "VEGAN" ]
+      "name" : "Schwarzwurzelgemüse",
+      "category" : "Beilagen",
+      "price" : 1.4,
+      "studentPrice" : 1.4,
+      "employeePrice" : 1.5,
+      "guestPrice" : 2.0,
+      "dietary" : [ "GLUTEN_FREE", "VEGETARIAN" ]
     }, {
       "name" : "Karamelpudding",
       "category" : "Nachspeisen",
@@ -751,6 +799,14 @@
       "employeePrice" : 1.2,
       "guestPrice" : 1.6,
       "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Mango Joghurt - vegan",
+      "category" : "Nachspeisen",
+      "price" : 1.0,
+      "studentPrice" : 1.0,
+      "employeePrice" : 1.2,
+      "guestPrice" : 1.6,
+      "dietary" : [ "VEGAN" ]
     }, {
       "name" : "Aprikosen Fromage",
       "category" : "Nachspeisen",
