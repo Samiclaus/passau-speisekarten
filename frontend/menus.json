@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 1,
-  "generatedAt" : "2026-12-12T03:00:29.227384380+01:00",
+  "generatedAt" : "2026-12-12T22:47:11.777309412+01:00",
   "menus" : [ {
     "restaurantId" : "goldenes-schiff",
     "validFrom" : "2026-12-02",
@@ -441,14 +441,6 @@
       "guestPrice" : 6.1,
       "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
-      "name" : "Seelachs paniert mit Dillmayonaise und Salzkartoffeln",
-      "category" : "Hauptgerichte",
-      "price" : 4.4,
-      "studentPrice" : 4.4,
-      "employeePrice" : 5.7,
-      "guestPrice" : 7.4,
-      "dietary" : [ "FISH" ]
-    }, {
       "name" : "Schweineschnitzel mit Champingnos-Rahmsoße und Bio-Nudeln",
       "category" : "Hauptgerichte",
       "price" : 4.4,
@@ -464,6 +456,14 @@
       "employeePrice" : 5.7,
       "guestPrice" : 7.4,
       "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Seelachs paniert mit Dillmayonaise und Salzkartoffeln",
+      "category" : "Hauptgerichte",
+      "price" : 4.4,
+      "studentPrice" : 4.4,
+      "employeePrice" : 5.7,
+      "guestPrice" : 7.4,
+      "dietary" : [ "FISH" ]
     }, {
       "name" : "Reis Djuvec Art",
       "category" : "Beilagen",
@@ -608,14 +608,6 @@
       "guestPrice" : 1.6,
       "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "Veganer Fruchtquark",
-      "category" : "Nachspeisen",
-      "price" : 1.2,
-      "studentPrice" : 1.2,
-      "employeePrice" : 1.5,
-      "guestPrice" : 1.7,
-      "dietary" : [ "VEGAN" ]
-    }, {
       "name" : "Schmankerlcreme",
       "category" : "Nachspeisen",
       "price" : 1.2,
@@ -623,6 +615,14 @@
       "employeePrice" : 1.5,
       "guestPrice" : 1.7,
       "dietary" : [ "CONTAINS_ALCOHOL", "VEGETARIAN" ]
+    }, {
+      "name" : "Veganer Fruchtquark",
+      "category" : "Nachspeisen",
+      "price" : 1.2,
+      "studentPrice" : 1.2,
+      "employeePrice" : 1.5,
+      "guestPrice" : 1.7,
+      "dietary" : [ "VEGAN" ]
     } ]
   }, {
     "restaurantId" : "uni-passau-mensa",
@@ -679,14 +679,6 @@
       "guestPrice" : 2.0,
       "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "Rosmarinrösti",
-      "category" : "Beilagen",
-      "price" : 1.4,
-      "studentPrice" : 1.4,
-      "employeePrice" : 1.5,
-      "guestPrice" : 2.0,
-      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
-    }, {
       "name" : "Mischgemüse",
       "category" : "Beilagen",
       "price" : 1.4,
@@ -696,6 +688,14 @@
       "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
       "name" : "Kartoffel-Gurkensalat",
+      "category" : "Beilagen",
+      "price" : 1.4,
+      "studentPrice" : 1.4,
+      "employeePrice" : 1.5,
+      "guestPrice" : 2.0,
+      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
+    }, {
+      "name" : "Rosmarinrösti",
       "category" : "Beilagen",
       "price" : 1.4,
       "studentPrice" : 1.4,
