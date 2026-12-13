@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 1,
-  "generatedAt" : "2026-12-12T22:47:11.777309412+01:00",
+  "generatedAt" : "2026-12-13T01:46:27.683920341+01:00",
   "menus" : [ {
     "restaurantId" : "goldenes-schiff",
     "validFrom" : "2026-12-02",
@@ -198,13 +198,6 @@
       "description" : "Erbsen / Langkornreis / Aurorasoße",
       "dietary" : [ "VEGETARIAN" ]
     } ]
-  }, {
-    "restaurantId" : "uni-passau-mensa",
-    "validFrom" : "2026-12-12",
-    "validUntil" : "2026-12-12",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
-    "items" : [ ]
   }, {
     "restaurantId" : "uni-passau-mensa",
     "validFrom" : "2026-12-13",
@@ -719,5 +712,12 @@
       "guestPrice" : 1.7,
       "dietary" : [ "CONTAINS_ALCOHOL", "VEGETARIAN" ]
     } ]
+  }, {
+    "restaurantId" : "uni-passau-mensa",
+    "validFrom" : "2026-12-19",
+    "validUntil" : "2026-12-19",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
+    "items" : [ ]
   } ]
 }
