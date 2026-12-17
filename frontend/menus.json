@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 1,
-  "generatedAt" : "2026-12-17T13:37:16.621964231+01:00",
+  "generatedAt" : "2026-12-17T16:31:30.732461574+01:00",
   "menus" : [ {
     "restaurantId" : "pomeranz",
     "validFrom" : "2026-12-15",
@@ -94,30 +94,6 @@
       "guestPrice" : 1.5,
       "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "Pizza Regina",
-      "category" : "Hauptgerichte",
-      "price" : null,
-      "studentPrice" : null,
-      "employeePrice" : null,
-      "guestPrice" : null,
-      "dietary" : [ "PORK" ]
-    }, {
-      "name" : "Pizza Magherita",
-      "category" : "Hauptgerichte",
-      "price" : null,
-      "studentPrice" : null,
-      "employeePrice" : null,
-      "guestPrice" : null,
-      "dietary" : [ "VEGETARIAN" ]
-    }, {
-      "name" : "Pizza Vegan",
-      "category" : "Hauptgerichte",
-      "price" : null,
-      "studentPrice" : null,
-      "employeePrice" : null,
-      "guestPrice" : null,
-      "dietary" : [ "VEGAN" ]
-    }, {
       "name" : "Kartoffelrösti mit feinen Bohnen",
       "category" : "Hauptgerichte",
       "price" : 2.3,
@@ -126,14 +102,6 @@
       "guestPrice" : 6.1,
       "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
-      "name" : "Rote Beete Puffer mit veganem Soja-Dip und Gartengemüse",
-      "category" : "Hauptgerichte",
-      "price" : 3.8,
-      "studentPrice" : 3.8,
-      "employeePrice" : 4.7,
-      "guestPrice" : 7.1,
-      "dietary" : [ "VEGAN" ]
-    }, {
       "name" : "Gnocchi mit Tomaten",
       "category" : "Hauptgerichte",
       "price" : 3.8,
@@ -141,6 +109,14 @@
       "employeePrice" : 4.7,
       "guestPrice" : 7.1,
       "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Rote Beete Puffer mit veganem Soja-Dip und Gartengemüse",
+      "category" : "Hauptgerichte",
+      "price" : 3.8,
+      "studentPrice" : 3.8,
+      "employeePrice" : 4.7,
+      "guestPrice" : 7.1,
+      "dietary" : [ "VEGAN" ]
     }, {
       "name" : "Putengeschnetzeltes in Curry soße mit Reis",
       "category" : "Hauptgerichte",
@@ -158,13 +134,29 @@
       "guestPrice" : 8.2,
       "dietary" : [ "POULTRY" ]
     }, {
-      "name" : "Reis mit Kräuter",
-      "category" : "Beilagen",
-      "price" : 1.2,
-      "studentPrice" : 1.2,
-      "employeePrice" : 1.4,
-      "guestPrice" : 1.9,
-      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
+      "name" : "Pizza Magherita",
+      "category" : "Hauptgerichte",
+      "price" : 6.7,
+      "studentPrice" : 6.7,
+      "employeePrice" : 7.1,
+      "guestPrice" : 7.1,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Pizza Vegan",
+      "category" : "Hauptgerichte",
+      "price" : 8.1,
+      "studentPrice" : 8.1,
+      "employeePrice" : 8.6,
+      "guestPrice" : 8.6,
+      "dietary" : [ "VEGAN" ]
+    }, {
+      "name" : "Pizza Regina",
+      "category" : "Hauptgerichte",
+      "price" : 9.2,
+      "studentPrice" : 9.2,
+      "employeePrice" : 9.7,
+      "guestPrice" : 9.7,
+      "dietary" : [ "PORK" ]
     }, {
       "name" : "Gemischter Salat",
       "category" : "Beilagen",
@@ -530,14 +522,6 @@
       "guestPrice" : 7.1,
       "dietary" : [ "GLUTEN_FREE", "PORK" ]
     }, {
-      "name" : "Vegane Currywurst mit Pommes Frites",
-      "category" : "Hauptgerichte",
-      "price" : 4.4,
-      "studentPrice" : 4.4,
-      "employeePrice" : 5.7,
-      "guestPrice" : 7.4,
-      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
-    }, {
       "name" : "Kaaspressknödel auf Rahmwirsing",
       "category" : "Hauptgerichte",
       "price" : 4.4,
@@ -545,6 +529,14 @@
       "employeePrice" : 5.7,
       "guestPrice" : 7.4,
       "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Vegane Currywurst mit Pommes Frites",
+      "category" : "Hauptgerichte",
+      "price" : 4.4,
+      "studentPrice" : 4.4,
+      "employeePrice" : 5.7,
+      "guestPrice" : 7.4,
+      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
       "name" : "Bio-Basmatireis",
       "category" : "Beilagen",
@@ -720,14 +712,6 @@
       "guestPrice" : 2.0,
       "dietary" : [ "VEGETARIAN" ]
     }, {
-      "name" : "Ziggy Fries",
-      "category" : "Beilagen",
-      "price" : 1.4,
-      "studentPrice" : 1.4,
-      "employeePrice" : 1.5,
-      "guestPrice" : 2.0,
-      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
-    }, {
       "name" : "Rahmspinat",
       "category" : "Beilagen",
       "price" : 1.4,
@@ -735,6 +719,14 @@
       "employeePrice" : 1.5,
       "guestPrice" : 2.0,
       "dietary" : [ "GLUTEN_FREE", "VEGETARIAN" ]
+    }, {
+      "name" : "Ziggy Fries",
+      "category" : "Beilagen",
+      "price" : 1.4,
+      "studentPrice" : 1.4,
+      "employeePrice" : 1.5,
+      "guestPrice" : 2.0,
+      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
       "name" : "Bananenquark",
       "category" : "Nachspeisen",
