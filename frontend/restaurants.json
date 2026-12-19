@@ -1,6 +1,16 @@
 {
   "schemaVersion" : 1,
   "restaurants" : [ {
+    "id" : "isapori",
+    "name" : "i Sapori della Toscana",
+    "address" : "Theresienstraße 23, 94032 Passau",
+    "sourceUrl" : "https://sapori-toscana.com/"
+  }, {
+    "id" : "wilma-wunder",
+    "name" : "Wilma Wunder Passau",
+    "address" : "Ludwigstraße 8, 94032 Passau",
+    "sourceUrl" : "https://www.wilma-wunder.de/restaurants/passau/"
+  }, {
     "id" : "uni-passau-mensa",
     "name" : "Uni-Mensa Passau",
     "address" : "Innstraße 27, 94032 Passau",
@@ -11,7 +21,6 @@
     "address" : "Bratfischwinkel 5, 94032 Passau",
     "sourceUrl" : "https://www.restaurant-pomeranz.de/Speisekarte/",
     "openingHours" : {
-      "seasonalRuleNote" : "Laut offizieller Website gelten an Feiertagen ebenfalls 11:30–14:00 und 17:30–23:00 Uhr. Sondertermine bitte anhand der Website prüfen.",
       "sourceUrl" : "https://www.restaurant-pomeranz.de/Speisekarte/",
       "exceptions" : [ ],
       "regularOpeningHours" : {
@@ -76,7 +85,8 @@
           "from" : "11:30"
         } ],
         "SUNDAY" : [ ]
-      }
+      },
+      "seasonalRuleNote" : "Laut offizieller Website gelten an Feiertagen ebenfalls 11:30–14:00 und 17:30–23:00 Uhr. Sondertermine bitte anhand der Website prüfen."
     },
     "menuPdfUrl" : "https://www.restaurant-pomeranz.de/.cm4all/uproc.php/0/2026-12-15-Mittagskarte.pdf?cdp=a&_=1a2751272a8"
   }, {
@@ -85,15 +95,5 @@
     "address" : "Unterer Sand 8, 94032 Passau",
     "sourceUrl" : "https://goldenesschiff.de/",
     "menuPdfUrl" : "https://goldenesschiff.de/sonstiges/mittagsangebote"
-  }, {
-    "id" : "isapori",
-    "name" : "i Sapori della Toscana",
-    "address" : "Theresienstraße 23, 94032 Passau",
-    "sourceUrl" : "https://sapori-toscana.com/"
-  }, {
-    "id" : "wilma-wunder",
-    "name" : "Wilma Wunder Passau",
-    "address" : "Ludwigstraße 8, 94032 Passau",
-    "sourceUrl" : "https://www.wilma-wunder.de/restaurants/passau/"
   } ]
 }
