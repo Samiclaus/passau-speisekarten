@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 1,
-  "generatedAt" : "2026-12-22T14:41:17.203359829+01:00",
+  "generatedAt" : "2026-12-22T17:22:24.916525522+01:00",
   "menus" : [ {
     "restaurantId" : "goldenes-schiff",
     "validFrom" : "2026-12-15",
@@ -220,6 +220,14 @@
       "guestPrice" : 2.0,
       "dietary" : [ "VEGETARIAN" ]
     }, {
+      "name" : "Bratkartoffeln",
+      "category" : "Beilagen",
+      "price" : 1.4,
+      "studentPrice" : 1.4,
+      "employeePrice" : 1.5,
+      "guestPrice" : 2.0,
+      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
+    }, {
       "name" : "Bunter Kartoffelsalat",
       "category" : "Beilagen",
       "price" : 1.4,
@@ -229,14 +237,6 @@
       "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
     }, {
       "name" : "Gemüsecocktail Cordial",
-      "category" : "Beilagen",
-      "price" : 1.4,
-      "studentPrice" : 1.4,
-      "employeePrice" : 1.5,
-      "guestPrice" : 2.0,
-      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
-    }, {
-      "name" : "Bratkartoffeln",
       "category" : "Beilagen",
       "price" : 1.4,
       "studentPrice" : 1.4,
