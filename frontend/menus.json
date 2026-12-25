@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 1,
-  "generatedAt" : "2026-12-24T17:01:19.761713107+01:00",
+  "generatedAt" : "2026-12-25T14:17:41.013765036+01:00",
   "menus" : [ {
     "restaurantId" : "goldenes-schiff",
     "validFrom" : "2026-12-15",
@@ -158,32 +158,6 @@
       "dietary" : [ "VEGETARIAN" ]
     } ]
   }, {
-    "restaurantId" : "uni-passau-mensa",
-    "validFrom" : "2026-12-24",
-    "validUntil" : "2026-12-24",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
-    "items" : [ ]
-  }, {
-    "restaurantId" : "isapori",
-    "validFrom" : "2026-12-24",
-    "validUntil" : "2026-12-24",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://sapori-toscana.com/",
-    "items" : [ {
-      "name" : "Tortelini Di carne in brodo Vegetale von Facaccia",
-      "category" : "Hauptgerichte",
-      "price" : 12.0,
-      "description" : "",
-      "dietary" : [ "MEAT" ]
-    }, {
-      "name" : "Penne al Ragu oder Tomatensauce",
-      "category" : "Hauptgerichte",
-      "price" : 13.0,
-      "description" : "",
-      "dietary" : [ "MEAT" ]
-    } ]
-  }, {
     "restaurantId" : "wilma-wunder",
     "validFrom" : "2026-12-24",
     "validUntil" : "2026-12-24",
@@ -221,13 +195,13 @@
     "items" : [ {
       "name" : "Pizza Nduja",
       "category" : "Hauptgerichte",
-      "price" : 14.0,
+      "price" : 14.00,
       "description" : "Nduja, Oliven, Peperoni, kapern",
       "dietary" : [ "PORK" ]
     }, {
       "name" : "Pollo al forno in sugo di pomodoro",
       "category" : "Hauptgerichte",
-      "price" : 13.7,
+      "price" : 13.70,
       "description" : "",
       "dietary" : [ "POULTRY" ]
     } ]
@@ -263,6 +237,13 @@
     "restaurantId" : "uni-passau-mensa",
     "validFrom" : "2026-12-30",
     "validUntil" : "2026-12-30",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
+    "items" : [ ]
+  }, {
+    "restaurantId" : "uni-passau-mensa",
+    "validFrom" : "2026-12-31",
+    "validUntil" : "2026-12-31",
     "status" : "CURRENT",
     "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
     "items" : [ ]
