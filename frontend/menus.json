@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 1,
-  "generatedAt" : "2026-12-25T17:09:04.957101107+01:00",
+  "generatedAt" : "2026-12-26T13:38:20.900434095+01:00",
   "menus" : [ {
     "restaurantId" : "goldenes-schiff",
     "validFrom" : "2026-12-15",
@@ -30,13 +30,13 @@
     "items" : [ {
       "name" : "Kürbis-Lasagne",
       "category" : "Hauptgerichte",
-      "price" : 13.9,
+      "price" : 13.90,
       "description" : "Zucchini / Käse / Kernöl",
       "dietary" : [ "VEGETARIAN" ]
     }, {
       "name" : "Risotto alla Salsiccia",
       "category" : "Hauptgerichte",
-      "price" : 13.9,
+      "price" : 13.90,
       "description" : "Brokkoli / Frische Tomaten / Grana Padano",
       "dietary" : [ "PORK" ]
     } ]
@@ -69,13 +69,13 @@
     "items" : [ {
       "name" : "Kürbis-Lasagne",
       "category" : "Hauptgerichte",
-      "price" : 13.9,
+      "price" : 13.90,
       "description" : "Zucchini / Käse / Kernöl",
       "dietary" : [ "VEGETARIAN" ]
     }, {
       "name" : "Gedünstetem Hähnchenbrustfilet",
       "category" : "Hauptgerichte",
-      "price" : 13.9,
+      "price" : 13.90,
       "description" : "Paprika / Kartoffeln / Schmorsoße",
       "dietary" : [ "POULTRY" ]
     } ]
@@ -108,13 +108,13 @@
     "items" : [ {
       "name" : "Kürbis-Lasagne",
       "category" : "Hauptgerichte",
-      "price" : 13.9,
+      "price" : 13.90,
       "description" : "Zucchini / Käse / Kernöl",
       "dietary" : [ "VEGETARIAN" ]
     }, {
       "name" : "Spaghetti Pesce",
       "category" : "Hauptgerichte",
-      "price" : 13.9,
+      "price" : 13.90,
       "description" : "Fischfilet / Calamari / Fischfond",
       "dietary" : [ "FISH" ]
     } ]
@@ -147,13 +147,13 @@
     "items" : [ {
       "name" : "Kürbis-Lasagne",
       "category" : "Hauptgerichte",
-      "price" : 13.9,
+      "price" : 13.90,
       "description" : "Zucchini / Käse / Kernöl",
       "dietary" : [ "VEGETARIAN" ]
     }, {
       "name" : "Seehechtfilet",
       "category" : "Hauptgerichte",
-      "price" : 13.9,
+      "price" : 13.90,
       "description" : "Pilze / Couscous / Estragonschaum",
       "dietary" : [ "VEGETARIAN" ]
     } ]
@@ -180,13 +180,6 @@
       "dietary" : [ "VEGETARIAN" ]
     } ]
   }, {
-    "restaurantId" : "uni-passau-mensa",
-    "validFrom" : "2026-12-25",
-    "validUntil" : "2026-12-25",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
-    "items" : [ ]
-  }, {
     "restaurantId" : "isapori",
     "validFrom" : "2026-12-25",
     "validUntil" : "2026-12-25",
@@ -195,13 +188,13 @@
     "items" : [ {
       "name" : "Pizza Nduja",
       "category" : "Hauptgerichte",
-      "price" : 14.00,
+      "price" : 14.0,
       "description" : "Nduja, Oliven, Peperoni, kapern",
       "dietary" : [ "PORK" ]
     }, {
       "name" : "Pollo al forno in sugo di pomodoro",
       "category" : "Hauptgerichte",
-      "price" : 13.70,
+      "price" : 13.7,
       "description" : "",
       "dietary" : [ "POULTRY" ]
     } ]
@@ -244,6 +237,13 @@
     "restaurantId" : "uni-passau-mensa",
     "validFrom" : "2026-12-31",
     "validUntil" : "2026-12-31",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
+    "items" : [ ]
+  }, {
+    "restaurantId" : "uni-passau-mensa",
+    "validFrom" : "2027-01-01",
+    "validUntil" : "2027-01-01",
     "status" : "CURRENT",
     "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
     "items" : [ ]
