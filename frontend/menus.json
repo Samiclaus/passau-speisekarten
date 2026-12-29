@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 1,
-  "generatedAt" : "2026-12-28T20:37:55.169397625+01:00",
+  "generatedAt" : "2026-12-29T15:43:39.030215942+01:00",
   "menus" : [ {
     "restaurantId" : "goldenes-schiff",
     "validFrom" : "2026-12-15",
@@ -155,54 +155,6 @@
       "category" : "Hauptgerichte",
       "price" : 13.9,
       "description" : "Pilze / Couscous / Estragonschaum",
-      "dietary" : [ "VEGETARIAN" ]
-    } ]
-  }, {
-    "restaurantId" : "uni-passau-mensa",
-    "validFrom" : "2026-12-28",
-    "validUntil" : "2026-12-28",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
-    "items" : [ ]
-  }, {
-    "restaurantId" : "isapori",
-    "validFrom" : "2026-12-28",
-    "validUntil" : "2026-12-28",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://sapori-toscana.com/",
-    "items" : [ {
-      "name" : "Spaghettoni Nduja",
-      "category" : "Hauptgerichte",
-      "price" : 13.0,
-      "description" : "Zwiebeln, Pomodoro, Nduja, Öl",
-      "dietary" : [ "PORK" ]
-    }, {
-      "name" : "Malfatti Ricotta – Spinat",
-      "category" : "Hauptgerichte",
-      "price" : 12.5,
-      "description" : "Spinat-Ricotta-Nocken",
-      "dietary" : [ "VEGETARIAN" ]
-    } ]
-  }, {
-    "restaurantId" : "wilma-wunder",
-    "validFrom" : "2026-12-28",
-    "validUntil" : "2026-12-28",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://www.amadeusgo.de/selfordering/index/Ay7yoX/?table=aKstqjlQoGieF%2BygO0DbrVAqxTj2dSePdDHM%2FbwNRv3nngSZT4A%2BGPlXy3ghjVZP7B2hHaRD",
-    "items" : [ {
-      "name" : "Hähnchengeschnetzeltes mit Spätzle",
-      "category" : "Hauptgerichte",
-      "price" : 10.9,
-      "dietary" : [ "POULTRY" ]
-    }, {
-      "name" : "Gnocchi mit Kürbis,Kräuter und Hackfleisch in Rahm",
-      "category" : "Hauptgerichte",
-      "price" : 10.9,
-      "dietary" : [ "MEAT" ]
-    }, {
-      "name" : "Flammkuchen mit Feta, Spinat, Zwiebel und Schmand",
-      "category" : "Hauptgerichte",
-      "price" : 10.9,
       "dietary" : [ "VEGETARIAN" ]
     } ]
   }, {
@@ -392,6 +344,13 @@
     "restaurantId" : "uni-passau-mensa",
     "validFrom" : "2027-01-03",
     "validUntil" : "2027-01-03",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
+    "items" : [ ]
+  }, {
+    "restaurantId" : "uni-passau-mensa",
+    "validFrom" : "2027-01-04",
+    "validUntil" : "2027-01-04",
     "status" : "CURRENT",
     "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
     "items" : [ ]
