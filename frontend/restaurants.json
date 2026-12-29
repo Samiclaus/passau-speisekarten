@@ -7,11 +7,6 @@
     "sourceUrl" : "https://goldenesschiff.de/",
     "menuPdfUrl" : "https://goldenesschiff.de/sonstiges/mittagsangebote"
   }, {
-    "id" : "uni-passau-mensa",
-    "name" : "Uni-Mensa Passau",
-    "address" : "Innstraße 27, 94032 Passau",
-    "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P"
-  }, {
     "id" : "pomeranz",
     "name" : "Restaurant Pomeranz",
     "address" : "Bratfischwinkel 5, 94032 Passau",
@@ -85,6 +80,11 @@
       "seasonalRuleNote" : "Laut offizieller Website gelten an Feiertagen ebenfalls 11:30–14:00 und 17:30–23:00 Uhr. Sondertermine bitte anhand der Website prüfen."
     },
     "menuPdfUrl" : "https://www.restaurant-pomeranz.de/.cm4all/uproc.php/0/2026-12-15-Mittagskarte.pdf?cdp=a&_=1a2751272a8"
+  }, {
+    "id" : "uni-passau-mensa",
+    "name" : "Uni-Mensa Passau",
+    "address" : "Innstraße 27, 94032 Passau",
+    "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P"
   }, {
     "id" : "isapori",
     "name" : "i Sapori della Toscana",
