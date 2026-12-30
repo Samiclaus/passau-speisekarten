@@ -17,6 +17,33 @@
     "address" : "Bratfischwinkel 5, 94032 Passau",
     "sourceUrl" : "https://www.restaurant-pomeranz.de/Speisekarte/",
     "openingHours" : {
+      "regularServiceHours" : {
+        "MONDAY" : [ ],
+        "TUESDAY" : [ {
+          "to" : "14:00",
+          "from" : "11:30"
+        } ],
+        "WEDNESDAY" : [ {
+          "to" : "14:00",
+          "from" : "11:30"
+        } ],
+        "THURSDAY" : [ {
+          "to" : "14:00",
+          "from" : "11:30"
+        } ],
+        "FRIDAY" : [ {
+          "to" : "14:00",
+          "from" : "11:30"
+        } ],
+        "SATURDAY" : [ {
+          "to" : "14:00",
+          "from" : "11:30"
+        } ],
+        "SUNDAY" : [ ]
+      },
+      "seasonalRuleNote" : "Laut offizieller Website gelten an Feiertagen ebenfalls 11:30–14:00 und 17:30–23:00 Uhr. Sondertermine bitte anhand der Website prüfen.",
+      "sourceUrl" : "https://www.restaurant-pomeranz.de/Speisekarte/",
+      "exceptions" : [ ],
       "regularOpeningHours" : {
         "MONDAY" : [ ],
         "TUESDAY" : [ {
@@ -53,33 +80,6 @@
         }, {
           "to" : "23:00",
           "from" : "17:30"
-        } ],
-        "SUNDAY" : [ ]
-      },
-      "exceptions" : [ ],
-      "sourceUrl" : "https://www.restaurant-pomeranz.de/Speisekarte/",
-      "seasonalRuleNote" : "Laut offizieller Website gelten an Feiertagen ebenfalls 11:30–14:00 und 17:30–23:00 Uhr. Sondertermine bitte anhand der Website prüfen.",
-      "regularServiceHours" : {
-        "MONDAY" : [ ],
-        "TUESDAY" : [ {
-          "to" : "14:00",
-          "from" : "11:30"
-        } ],
-        "WEDNESDAY" : [ {
-          "to" : "14:00",
-          "from" : "11:30"
-        } ],
-        "THURSDAY" : [ {
-          "to" : "14:00",
-          "from" : "11:30"
-        } ],
-        "FRIDAY" : [ {
-          "to" : "14:00",
-          "from" : "11:30"
-        } ],
-        "SATURDAY" : [ {
-          "to" : "14:00",
-          "from" : "11:30"
         } ],
         "SUNDAY" : [ ]
       }
