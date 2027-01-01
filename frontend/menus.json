@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 1,
-  "generatedAt" : "2026-12-31T17:55:08.237929503+01:00",
+  "generatedAt" : "2027-01-01T15:41:45.391056332+01:00",
   "menus" : [ {
     "restaurantId" : "goldenes-schiff",
     "validFrom" : "2026-12-15",
@@ -158,32 +158,6 @@
       "dietary" : [ "VEGETARIAN" ]
     } ]
   }, {
-    "restaurantId" : "uni-passau-mensa",
-    "validFrom" : "2026-12-31",
-    "validUntil" : "2026-12-31",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
-    "items" : [ ]
-  }, {
-    "restaurantId" : "isapori",
-    "validFrom" : "2026-12-31",
-    "validUntil" : "2026-12-31",
-    "status" : "CURRENT",
-    "sourceUrl" : "https://sapori-toscana.com/",
-    "items" : [ {
-      "name" : "Tortelini Di carne in brodo Vegetale von Facaccia",
-      "category" : "Hauptgerichte",
-      "price" : 12.0,
-      "description" : "",
-      "dietary" : [ "MEAT" ]
-    }, {
-      "name" : "Penne al Ragu oder Tomatensauce",
-      "category" : "Hauptgerichte",
-      "price" : 13.0,
-      "description" : "",
-      "dietary" : [ "MEAT" ]
-    } ]
-  }, {
     "restaurantId" : "wilma-wunder",
     "validFrom" : "2026-12-31",
     "validUntil" : "2026-12-31",
@@ -221,13 +195,13 @@
     "items" : [ {
       "name" : "Pizza Nduja",
       "category" : "Hauptgerichte",
-      "price" : 14.0,
+      "price" : 14.00,
       "description" : "Nduja, Oliven, Peperoni, kapern",
       "dietary" : [ "PORK" ]
     }, {
       "name" : "Pollo al forno in sugo di pomodoro",
       "category" : "Hauptgerichte",
-      "price" : 13.7,
+      "price" : 13.70,
       "description" : "",
       "dietary" : [ "POULTRY" ]
     } ]
@@ -266,5 +240,100 @@
     "status" : "CURRENT",
     "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
     "items" : [ ]
+  }, {
+    "restaurantId" : "uni-passau-mensa",
+    "validFrom" : "2027-01-07",
+    "validUntil" : "2027-01-07",
+    "status" : "CURRENT",
+    "sourceUrl" : "https://www.stwno.de/infomax/daten-extern/html/speiseplaene.php?einrichtung=UNI-P",
+    "items" : [ {
+      "name" : "Karotten-Ingwer-Suppe",
+      "category" : "Suppen",
+      "price" : 0.8,
+      "studentPrice" : 0.8,
+      "employeePrice" : 1.0,
+      "guestPrice" : 1.5,
+      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
+    }, {
+      "name" : "Perlgraupen Kürbis-Curry",
+      "category" : "Hauptgerichte",
+      "price" : 2.3,
+      "studentPrice" : 2.3,
+      "employeePrice" : 3.3,
+      "guestPrice" : 6.1,
+      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
+    }, {
+      "name" : "Paprikaschote mit Couscous gefüllt auf Ratatouille",
+      "category" : "Hauptgerichte",
+      "price" : 4.4,
+      "studentPrice" : 4.4,
+      "employeePrice" : 5.7,
+      "guestPrice" : 7.4,
+      "dietary" : [ "VEGAN" ]
+    }, {
+      "name" : "Wrap mit roter Bete Falafel vegan",
+      "category" : "Hauptgerichte",
+      "price" : 4.4,
+      "studentPrice" : 4.4,
+      "employeePrice" : 5.7,
+      "guestPrice" : 7.4,
+      "dietary" : [ "VEGAN" ]
+    }, {
+      "name" : "Paniertes Hähnchenschnitzel, gebackene Kartoffeln",
+      "category" : "Hauptgerichte",
+      "price" : 5.5,
+      "studentPrice" : 5.5,
+      "employeePrice" : 6.7,
+      "guestPrice" : 8.2,
+      "dietary" : [ "POULTRY" ]
+    }, {
+      "name" : "Bio-Paprikareis",
+      "category" : "Beilagen",
+      "price" : 1.2,
+      "studentPrice" : 1.2,
+      "employeePrice" : 1.4,
+      "guestPrice" : 1.9,
+      "dietary" : [ "GLUTEN_FREE", "ORGANIC", "VEGAN" ]
+    }, {
+      "name" : "Gemischter Salat",
+      "category" : "Beilagen",
+      "price" : 1.3,
+      "studentPrice" : 1.3,
+      "employeePrice" : 1.5,
+      "guestPrice" : 2.0,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Lauchgemüse",
+      "category" : "Beilagen",
+      "price" : 1.4,
+      "studentPrice" : 1.4,
+      "employeePrice" : 1.5,
+      "guestPrice" : 2.0,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Gebackene Kartoffeln",
+      "category" : "Beilagen",
+      "price" : 1.4,
+      "studentPrice" : 1.4,
+      "employeePrice" : 1.5,
+      "guestPrice" : 2.0,
+      "dietary" : [ "GLUTEN_FREE", "VEGAN" ]
+    }, {
+      "name" : "Zitronenquark",
+      "category" : "Nachspeisen",
+      "price" : 0.9,
+      "studentPrice" : 0.9,
+      "employeePrice" : 1.1,
+      "guestPrice" : 1.6,
+      "dietary" : [ "VEGETARIAN" ]
+    }, {
+      "name" : "Milchreis mit Erdbeeren",
+      "category" : "Nachspeisen",
+      "price" : 1.2,
+      "studentPrice" : 1.2,
+      "employeePrice" : 1.5,
+      "guestPrice" : 1.7,
+      "dietary" : [ "VEGETARIAN" ]
+    } ]
   } ]
 }
